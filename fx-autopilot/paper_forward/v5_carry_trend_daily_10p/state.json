@@ -1,15 +1,15 @@
 {
   "spec_id": "v5_carry_trend_daily_10p",
   "spec_hash": "28d7511bea23d902a3e234d4f3bf9425c0ba81dc3a4c38578517040c3290b028",
-  "last_bar": "2026-11-30 07:00:00+00:00",
+  "last_bar": "2026-11-30 21:00:00+00:00",
   "started_at": "2026-09-26T05:37:30.159940+00:00",
   "start": "2026-09-26 03:39:59.101663+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1090,
+  "bars_processed": 1104,
   "risk_state": {
-    "equity": 1006977.5104186146,
-    "hwm": 1007967.6568967534,
+    "equity": 1008203.8605129957,
+    "hwm": 1008924.7828697739,
     "day_key": "2026-11-30",
     "week_key": "2026-W49",
     "day_start_equity": 1006126.8691376125,
@@ -19,7 +19,7 @@
     "broker_connected": true
   },
   "broker_state": {
-    "cash": 996003.0095295664,
+    "cash": 996027.0493300931,
     "positions": {
       "NZDUSD": {
         "client_order_id": "d4f0c64dcbe99ac0f66dc760",
@@ -31,12 +31,12 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 1049,
-        "best_close": 0.54362,
+        "bars": 1063,
+        "best_close": 0.5418050000000001,
         "cost_spread": 16.52568750000342,
         "cost_slip": 3.14775,
         "commission": 0.0,
-        "swap": 17.585198884974254,
+        "swap": 17.881805918621513,
         "equity_at_entry": 1000000.0,
         "risk_jpy": 2847.3526899190115,
         "notional_jpy": 89189.13543750001,
@@ -55,12 +55,12 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 1049,
+        "bars": 1063,
         "best_close": 0.84428,
         "cost_spread": 34.049157176780575,
         "cost_slip": 3.7832396863075024,
         "commission": 0.0,
-        "swap": 661.0330017123288,
+        "swap": 672.5105445205479,
         "equity_at_entry": 1000000.0,
         "risk_jpy": 3783.9873852398086,
         "notional_jpy": 157387.5,
@@ -79,12 +79,12 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 791,
-        "best_close": 1.08847,
+        "bars": 805,
+        "best_close": 1.0867850000000001,
         "cost_spread": 5.541795000001147,
         "cost_slip": 3.16674,
         "commission": 0.0,
-        "swap": 135.81695205479446,
+        "swap": 138.79125856164376,
         "equity_at_entry": 1001708.3297893192,
         "risk_jpy": 3709.0917259696034,
         "notional_jpy": 177297.5,
@@ -103,12 +103,12 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 460,
+        "bars": 474,
         "best_close": 160.0195,
         "cost_spread": 1.4999999999929514,
         "cost_slip": 2.0,
         "commission": 0.0,
-        "swap": 259.30303767123286,
+        "swap": 268.594381849315,
         "equity_at_entry": 993407.3792090651,
         "risk_jpy": 3781.1222014566674,
         "notional_jpy": 157913.5,
@@ -131,34 +131,34 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-11-30 07:00:00+00:00"
+      "last_bar": "2026-11-30 21:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-11-30 07:00:00+00:00"
+      "last_bar": "2026-11-30 21:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-11-30 07:00:00+00:00"
+      "last_bar": "2026-11-30 21:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-11-30 07:00:00+00:00"
+      "last_bar": "2026-11-30 21:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-11-30 07:00:00+00:00"
+      "last_bar": "2026-11-30 21:00:00+00:00"
     },
     "AUDJPY": {
-      "last_bar": "2026-11-30 07:00:00+00:00"
+      "last_bar": "2026-11-30 21:00:00+00:00"
     },
     "GBPJPY": {
-      "last_bar": "2026-11-30 07:00:00+00:00"
+      "last_bar": "2026-11-30 21:00:00+00:00"
     },
     "NZDUSD": {
-      "last_bar": "2026-11-30 07:00:00+00:00"
+      "last_bar": "2026-11-30 21:00:00+00:00"
     },
     "USDCAD": {
-      "last_bar": "2026-11-30 07:00:00+00:00"
+      "last_bar": "2026-11-30 21:00:00+00:00"
     },
     "USDCHF": {
-      "last_bar": "2026-11-30 07:00:00+00:00"
+      "last_bar": "2026-11-30 21:00:00+00:00"
     }
   }
 }
