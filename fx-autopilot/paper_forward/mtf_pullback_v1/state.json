@@ -1,16 +1,16 @@
 {
   "spec_id": "mtf_pullback_v1",
   "spec_hash": "14a8d8273c9e77caa2977a65edc4b3559924142d6347458495d7b709fb5c6f3d",
-  "last_bar": "2026-11-30 21:00:00+00:00",
+  "last_bar": "2026-12-01 15:00:00+00:00",
   "started_at": "2026-09-25T12:21:53.931622+00:00",
   "start": "2026-09-25 12:17:20.630871+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1112,
+  "bars_processed": 1130,
   "risk_state": {
-    "equity": 1020132.9782811103,
+    "equity": 1015185.4556393825,
     "hwm": 1020132.9782811103,
-    "day_key": "2026-11-30",
+    "day_key": "2026-12-01",
     "week_key": "2026-W49",
     "day_start_equity": 1020132.9782811103,
     "week_start_equity": 1020132.9782811103,
@@ -19,7 +19,7 @@
     "broker_connected": true
   },
   "broker_state": {
-    "cash": 1020132.9782811103,
+    "cash": 1015185.4556393825,
     "positions": {},
     "pending": [],
     "client_ids": [
@@ -33,6 +33,7 @@
       "9b9f6db9e58a317e9ed87eb4",
       "9f9565f853688b95b5b8e1bf",
       "a3bea3d24f8405d97c38db4d",
+      "b27b6b32ba0e86c7d11e84fc",
       "cb5244e8ef4e4d10f8081fb6",
       "cdea5c640b5c97192c3ef39c",
       "d1cd316d621c062b68f3a918",
@@ -41,19 +42,19 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-11-30 21:00:00+00:00"
+      "last_bar": "2026-12-01 15:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-11-30 21:00:00+00:00"
+      "last_bar": "2026-12-01 15:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-11-30 21:00:00+00:00"
+      "last_bar": "2026-12-01 15:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-11-30 21:00:00+00:00"
+      "last_bar": "2026-12-01 15:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-11-30 21:00:00+00:00"
+      "last_bar": "2026-12-01 15:00:00+00:00"
     }
   }
 }

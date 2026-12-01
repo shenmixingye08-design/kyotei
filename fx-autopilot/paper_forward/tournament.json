@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:54:43.944734+00:00",
+  "updated_at": "2026-12-01T16:18:27.762050+00:00",
   "champion": null,
   "champion_note": "LOCK 後 PAPER Forward 合格の候補なし → Champion = CASH（取引しない）",
   "challengers": [
@@ -34,9 +34,9 @@
       "fwd_return": -0.096858,
       "fwd_sharpe": -0.917266,
       "fwd_mdd": -0.150052,
-      "paper_days": 46,
+      "paper_days": 47,
       "paper_return": -0.14020173206620812,
-      "paper_sharpe": -7.507485554306096,
+      "paper_sharpe": -7.41149360850156,
       "paper_trades": 182
     },
     {
@@ -64,9 +64,9 @@
       "fwd_return": -0.02311,
       "fwd_sharpe": -0.396649,
       "fwd_mdd": -0.080473,
-      "paper_days": 46,
+      "paper_days": 47,
       "paper_return": 0.005426390000000225,
-      "paper_sharpe": 1.7779757035621546,
+      "paper_sharpe": 1.7591425766788906,
       "paper_trades": 5
     },
     {
@@ -94,9 +94,9 @@
       "fwd_return": -0.098093,
       "fwd_sharpe": -1.018042,
       "fwd_mdd": -0.126633,
-      "paper_days": 46,
+      "paper_days": 47,
       "paper_return": -0.013594830000000502,
-      "paper_sharpe": -0.9381099033165323,
+      "paper_sharpe": -0.92826156374839,
       "paper_trades": 43
     },
     {
@@ -124,10 +124,10 @@
       "fwd_return": -0.088246,
       "fwd_sharpe": -0.71704,
       "fwd_mdd": -0.151165,
-      "paper_days": 46,
-      "paper_return": 0.03330524999999973,
-      "paper_sharpe": 1.7932422320627983,
-      "paper_trades": 53
+      "paper_days": 47,
+      "paper_return": 0.03755045999999962,
+      "paper_sharpe": 1.9852666350072956,
+      "paper_trades": 54
     },
     {
       "spec_id": "mtf_pullback_v1",
@@ -155,10 +155,10 @@
       "fwd_return": -0.05868,
       "fwd_sharpe": -0.779788,
       "fwd_mdd": -0.103594,
-      "paper_days": 46,
-      "paper_return": 0.022065624330358746,
-      "paper_sharpe": 2.7126674798972243,
-      "paper_trades": 14
+      "paper_days": 47,
+      "paper_return": 0.017108731242080122,
+      "paper_sharpe": 2.0173140860139966,
+      "paper_trades": 15
     },
     {
       "spec_id": "regime_switch_v1",
@@ -173,8 +173,7 @@
         "test_forward_divergence"
       ],
       "paper_gate_fail": [
-        "paper_months<3",
-        "paper_not_positive"
+        "paper_months<3"
       ],
       "test_trades": 410,
       "test_pf": 0.94068,
@@ -186,10 +185,10 @@
       "fwd_return": -0.137887,
       "fwd_sharpe": -1.187237,
       "fwd_mdd": -0.150667,
-      "paper_days": 46,
-      "paper_return": -0.001897098412800613,
-      "paper_sharpe": -0.03447193534623627,
-      "paper_trades": 62
+      "paper_days": 47,
+      "paper_return": 0.0041790286913807595,
+      "paper_sharpe": 0.25497339162981664,
+      "paper_trades": 64
     },
     {
       "spec_id": "trend_donchian_v1",
@@ -215,9 +214,9 @@
       "fwd_return": -0.136032,
       "fwd_sharpe": -1.590584,
       "fwd_mdd": -0.150224,
-      "paper_days": 46,
-      "paper_return": -0.010350882807063089,
-      "paper_sharpe": -0.613963721685892,
+      "paper_days": 47,
+      "paper_return": -0.012655251242010501,
+      "paper_sharpe": -0.750992136369823,
       "paper_trades": 22
     },
     {
@@ -246,10 +245,10 @@
       "fwd_return": -0.034601,
       "fwd_sharpe": -0.16751,
       "fwd_mdd": -0.150124,
-      "paper_days": 46,
-      "paper_return": -0.04284181476387483,
-      "paper_sharpe": -1.9790516274738505,
-      "paper_trades": 52
+      "paper_days": 47,
+      "paper_return": -0.03734108704051775,
+      "paper_sharpe": -1.6791500567582174,
+      "paper_trades": 54
     },
     {
       "spec_id": "trend_tsmom_v1",
@@ -274,9 +273,9 @@
       "fwd_return": -0.053776,
       "fwd_sharpe": -0.655927,
       "fwd_mdd": -0.104471,
-      "paper_days": 46,
-      "paper_return": 0.05256216999999963,
-      "paper_sharpe": 5.121245990387995,
+      "paper_days": 47,
+      "paper_return": 0.05712616999999964,
+      "paper_sharpe": 5.445067772589129,
       "paper_trades": 9
     },
     {
@@ -302,9 +301,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -0.171799,
-      "paper_days": 45,
+      "paper_days": 46,
       "paper_return": -0.006992720159132548,
-      "paper_sharpe": -1.4792142622496243,
+      "paper_sharpe": -1.463271992826909,
       "paper_trades": 7
     },
     {
@@ -329,10 +328,10 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -1.167387,
-      "paper_days": 45,
-      "paper_return": 0.005164579948167214,
-      "paper_sharpe": 0.43615744863005523,
-      "paper_trades": 681
+      "paper_days": 46,
+      "paper_return": 0.0029459896207182368,
+      "paper_sharpe": 0.2613227349673577,
+      "paper_trades": 691
     },
     {
       "spec_id": "v12_carry_timed",
@@ -352,9 +351,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.122585,
-      "paper_days": 45,
-      "paper_return": 0.02708615999999986,
-      "paper_sharpe": 2.635216230736478,
+      "paper_days": 46,
+      "paper_return": 0.029068920000000054,
+      "paper_sharpe": 2.785194127279433,
       "paper_trades": 1
     },
     {
@@ -378,9 +377,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -0.172087,
-      "paper_days": 45,
-      "paper_return": 0.01485585000000067,
-      "paper_sharpe": 2.4988395760142175,
+      "paper_days": 46,
+      "paper_return": 0.01726259000000052,
+      "paper_sharpe": 2.83493920531194,
       "paper_trades": 1
     },
     {
@@ -406,9 +405,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -0.177125,
-      "paper_days": 45,
-      "paper_return": 0.04021091999999915,
-      "paper_sharpe": 3.6235371675549612,
+      "paper_days": 46,
+      "paper_return": 0.03785013999999931,
+      "paper_sharpe": 3.3421185302743757,
       "paper_trades": 1
     },
     {
@@ -434,9 +433,9 @@
         "paper_not_positive"
       ],
       "test_sharpe": -0.268266,
-      "paper_days": 45,
-      "paper_return": -0.0010507299999999997,
-      "paper_sharpe": -0.17355336598388504,
+      "paper_days": 46,
+      "paper_return": -0.0008052100000001117,
+      "paper_sharpe": -0.12675516283769037,
       "paper_trades": 3
     },
     {
@@ -462,9 +461,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -0.265515,
-      "paper_days": 45,
-      "paper_return": 0.026832319999999577,
-      "paper_sharpe": 3.981065267881642,
+      "paper_days": 46,
+      "paper_return": 0.02785911999999957,
+      "paper_sharpe": 4.085734212296814,
       "paper_trades": 0
     },
     {
@@ -491,9 +490,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -0.299149,
-      "paper_days": 45,
+      "paper_days": 46,
       "paper_return": -0.02987471999999991,
-      "paper_sharpe": -4.423646456605904,
+      "paper_sharpe": -4.372722821815585,
       "paper_trades": 3
     },
     {
@@ -520,9 +519,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -0.56587,
-      "paper_days": 45,
-      "paper_return": -0.013103389999999937,
-      "paper_sharpe": -2.1252096985469673,
+      "paper_days": 46,
+      "paper_return": -0.010535389999999922,
+      "paper_sharpe": -1.653248847228978,
       "paper_trades": 1
     },
     {
@@ -545,9 +544,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -0.258484,
-      "paper_days": 46,
-      "paper_return": 0.01191500000000012,
-      "paper_sharpe": 4.107168223203409,
+      "paper_days": 47,
+      "paper_return": 0.011119140000000138,
+      "paper_sharpe": 3.726728638816433,
       "paper_trades": 0
     },
     {
@@ -570,9 +569,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -0.05857,
-      "paper_days": 46,
-      "paper_return": 0.02018366000000027,
-      "paper_sharpe": 1.5368325145291049,
+      "paper_days": 47,
+      "paper_return": 0.021937799999999896,
+      "paper_sharpe": 1.6473244287244084,
       "paper_trades": 3
     },
     {
@@ -596,9 +595,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.103005,
-      "paper_days": 46,
+      "paper_days": 47,
       "paper_return": -0.00823735999999975,
-      "paper_sharpe": -1.618013135817059,
+      "paper_sharpe": -1.6009107703659355,
       "paper_trades": 10
     },
     {
@@ -622,7 +621,7 @@
         "paper_not_positive"
       ],
       "test_sharpe": -0.646369,
-      "paper_days": 46,
+      "paper_days": 47,
       "paper_return": 0.0,
       "paper_sharpe": null,
       "paper_trades": 0
@@ -646,9 +645,9 @@
         "paper_not_positive"
       ],
       "test_sharpe": -0.236601,
-      "paper_days": 46,
-      "paper_return": -0.00922122999999997,
-      "paper_sharpe": -0.7441373554759381,
+      "paper_days": 47,
+      "paper_return": -0.001397230000000027,
+      "paper_sharpe": -0.0776552773480788,
       "paper_trades": 20
     },
     {
@@ -661,9 +660,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.441711,
-      "paper_days": 46,
-      "paper_return": 0.011379610000000318,
-      "paper_sharpe": 4.0931510478709106,
+      "paper_days": 47,
+      "paper_return": 0.011865800000000482,
+      "paper_sharpe": 4.218582319104553,
       "paper_trades": 1
     },
     {
@@ -686,9 +685,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -0.173698,
-      "paper_days": 46,
-      "paper_return": 0.013675690000000351,
-      "paper_sharpe": 4.124789359916791,
+      "paper_days": 47,
+      "paper_return": 0.012966880000000458,
+      "paper_sharpe": 3.837987801905737,
       "paper_trades": 0
     },
     {
@@ -704,12 +703,13 @@
       ],
       "paper_gate_fail": [
         "paper_months<3",
-        "paper_trades"
+        "paper_trades",
+        "paper_backtest_divergence"
       ],
       "test_sharpe": 0.391782,
-      "paper_days": 46,
-      "paper_return": 0.0141215800000003,
-      "paper_sharpe": 1.3001106589977,
+      "paper_days": 47,
+      "paper_return": 0.020502960000000403,
+      "paper_sharpe": 1.8034378975212928,
       "paper_trades": 0
     },
     {
@@ -724,9 +724,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.524903,
-      "paper_days": 46,
-      "paper_return": 0.0059373100000001955,
-      "paper_sharpe": 2.1822352126246334,
+      "paper_days": 47,
+      "paper_return": 0.007055500000000325,
+      "paper_sharpe": 2.5346764933301507,
       "paper_trades": 2
     },
     {
@@ -739,12 +739,13 @@
       ],
       "paper_gate_fail": [
         "paper_months<3",
-        "paper_trades"
+        "paper_trades",
+        "paper_backtest_divergence"
       ],
       "test_sharpe": 0.366952,
-      "paper_days": 46,
-      "paper_return": 0.003117019999999915,
-      "paper_sharpe": 1.2613013238486617,
+      "paper_days": 47,
+      "paper_return": 0.004382510000000117,
+      "paper_sharpe": 1.7164026766996099,
       "paper_trades": 2
     },
     {
@@ -760,9 +761,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.499494,
-      "paper_days": 46,
-      "paper_return": 0.009666530000000728,
-      "paper_sharpe": 3.3892960559527645,
+      "paper_days": 47,
+      "paper_return": 0.010784720000000636,
+      "paper_sharpe": 3.706825023388744,
       "paper_trades": 0
     },
     {
@@ -778,9 +779,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.505282,
-      "paper_days": 45,
-      "paper_return": 0.00602859999999894,
-      "paper_sharpe": 2.2097930311703777,
+      "paper_days": 46,
+      "paper_return": 0.007148799999999067,
+      "paper_sharpe": 2.5616063823810786,
       "paper_trades": 4
     },
     {
@@ -804,9 +805,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -0.083373,
-      "paper_days": 45,
-      "paper_return": 0.008464720000001202,
-      "paper_sharpe": 3.1078464115037727,
+      "paper_days": 46,
+      "paper_return": 0.009198010000001089,
+      "paper_sharpe": 3.323447122427179,
       "paper_trades": 3
     },
     {
@@ -828,9 +829,9 @@
         "paper_months<3"
       ],
       "test_sharpe": -0.045796,
-      "paper_days": 45,
-      "paper_return": 0.001294503167315053,
-      "paper_sharpe": 0.3612252506670709,
+      "paper_days": 46,
+      "paper_return": 0.002019406532292045,
+      "paper_sharpe": 0.5495052213930753,
       "paper_trades": 32
     },
     {
@@ -851,9 +852,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.191054,
-      "paper_days": 45,
-      "paper_return": 0.008208659073217772,
-      "paper_sharpe": 1.6711931734532737,
+      "paper_days": 46,
+      "paper_return": 0.01001467766986619,
+      "paper_sharpe": 1.9931525842310165,
       "paper_trades": 2
     },
     {
@@ -872,9 +873,9 @@
         "paper_trades"
       ],
       "test_sharpe": 0.051877,
-      "paper_days": 45,
-      "paper_return": 0.0035269399999993123,
-      "paper_sharpe": 0.8250784368933827,
+      "paper_days": 46,
+      "paper_return": 0.004068729999999521,
+      "paper_sharpe": 0.9379205847406172,
       "paper_trades": 2
     },
     {
@@ -886,12 +887,13 @@
       ],
       "paper_gate_fail": [
         "paper_months<3",
-        "paper_trades"
+        "paper_trades",
+        "paper_backtest_divergence"
       ],
       "test_sharpe": 0.522722,
-      "paper_days": 45,
-      "paper_return": 0.00543309000000014,
-      "paper_sharpe": 1.4992209398699892,
+      "paper_days": 46,
+      "paper_return": 0.005962130000000121,
+      "paper_sharpe": 1.6238872945091665,
       "paper_trades": 4
     },
     {
@@ -907,9 +909,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.434233,
-      "paper_days": 45,
-      "paper_return": 0.01233611999999984,
-      "paper_sharpe": 3.0047889709439817,
+      "paper_days": 46,
+      "paper_return": 0.012272999999999978,
+      "paper_sharpe": 2.9546558449520766,
       "paper_trades": 3
     },
     {
@@ -927,9 +929,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.395869,
-      "paper_days": 45,
-      "paper_return": 0.01233611999999984,
-      "paper_sharpe": 3.0047889709439817,
+      "paper_days": 46,
+      "paper_return": 0.012272999999999978,
+      "paper_sharpe": 2.9546558449520766,
       "paper_trades": 3
     },
     {
@@ -951,9 +953,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.008347,
-      "paper_days": 45,
-      "paper_return": 0.024652620000000125,
-      "paper_sharpe": 2.427052730506238,
+      "paper_days": 46,
+      "paper_return": 0.028485790000000177,
+      "paper_sharpe": 2.740557607529597,
       "paper_trades": 1
     },
     {
@@ -977,9 +979,9 @@
         "paper_not_positive"
       ],
       "test_sharpe": -0.181258,
-      "paper_days": 45,
-      "paper_return": -0.003303980000000206,
-      "paper_sharpe": -0.4831798745422073,
+      "paper_days": 46,
+      "paper_return": -0.0013487300000002422,
+      "paper_sharpe": -0.18222247016522194,
       "paper_trades": 2
     },
     {
@@ -998,9 +1000,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.223979,
-      "paper_days": 45,
-      "paper_return": 0.019790590000000163,
-      "paper_sharpe": 2.4299139704452517,
+      "paper_days": 46,
+      "paper_return": 0.023544410000000182,
+      "paper_sharpe": 2.809307471768857,
       "paper_trades": 1
     },
     {
@@ -1022,9 +1024,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": 0.017552,
-      "paper_days": 45,
-      "paper_return": 0.04174990000000012,
-      "paper_sharpe": 4.57109129224339,
+      "paper_days": 46,
+      "paper_return": 0.04263017000000002,
+      "paper_sharpe": 4.600607536706885,
       "paper_trades": 0
     },
     {
@@ -1049,9 +1051,9 @@
         "paper_backtest_divergence"
       ],
       "test_sharpe": -0.136052,
-      "paper_days": 45,
-      "paper_return": 0.04174990000000012,
-      "paper_sharpe": 4.57109129224339,
+      "paper_days": 46,
+      "paper_return": 0.04263017000000002,
+      "paper_sharpe": 4.600607536706885,
       "paper_trades": 0
     },
     {
@@ -1076,9 +1078,9 @@
         "paper_not_positive"
       ],
       "test_sharpe": -0.162284,
-      "paper_days": 45,
-      "paper_return": -0.002313311157451814,
-      "paper_sharpe": -0.1430009327775287,
+      "paper_days": 46,
+      "paper_return": -0.00230109078155305,
+      "paper_sharpe": -0.13962876766184665,
       "paper_trades": 20
     }
   ],
