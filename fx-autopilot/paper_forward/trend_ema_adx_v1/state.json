@@ -1,25 +1,25 @@
 {
   "spec_id": "trend_ema_adx_v1",
   "spec_hash": "8fcf2bce96b78a30ed6b090780b7b408ec3fbfba864e546df4248966bf2d1a9e",
-  "last_bar": "2026-12-01 15:00:00+00:00",
+  "last_bar": "2026-12-02 14:00:00+00:00",
   "started_at": "2026-09-25T12:21:55.805194+00:00",
   "start": "2026-09-25 12:17:20.618233+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1130,
+  "bars_processed": 1153,
   "risk_state": {
-    "equity": 961702.0268956753,
+    "equity": 970337.6874546409,
     "hwm": 1000000.0,
-    "day_key": "2026-12-01",
+    "day_key": "2026-12-02",
     "week_key": "2026-W49",
-    "day_start_equity": 955812.3263167839,
+    "day_start_equity": 968370.7075223877,
     "week_start_equity": 950113.9484626575,
     "kill_switch": false,
     "kill_reason": "",
     "broker_connected": true
   },
   "broker_state": {
-    "cash": 948136.0268956758,
+    "cash": 947041.6874546414,
     "positions": {
       "USDJPY": {
         "client_order_id": "13f81d98d8cfd18e41126a7a",
@@ -27,16 +27,16 @@
         "units": 14000.0,
         "entry_time": "2026-11-26 17:00:00+00:00",
         "entry_price": 159.30100000000004,
-        "sl": 159.6879932384849,
+        "sl": 160.78300264487672,
         "tp": null,
         "trail": 0.5183057713551755,
         "max_bars": null,
-        "bars": 71,
-        "best_close": 160.27100000000002,
+        "bars": 94,
+        "best_close": 161.42950000000002,
         "cost_spread": 21.000000000299224,
         "cost_slip": 28.0,
         "commission": 0.0,
-        "swap": 389.968705479452,
+        "swap": 521.1095582191781,
         "equity_at_entry": 948208.5492231097,
         "risk_jpy": 4535.175499357786,
         "notional_jpy": 2230137.0,
@@ -73,6 +73,7 @@
       "536548c4a9337b13c110d3ae",
       "539c4f757075a58d478c3253",
       "5faed1ff14efbe9f1cf801b6",
+      "64e141b7d1ae8798a3d8fd4a",
       "693de3ade38dd0836271e068",
       "6e5962a3185e26dfde3fd85a",
       "6eae175128bfc6e778dfe617",
@@ -110,19 +111,19 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-12-01 15:00:00+00:00"
+      "last_bar": "2026-12-02 14:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-01 15:00:00+00:00"
+      "last_bar": "2026-12-02 14:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-01 15:00:00+00:00"
+      "last_bar": "2026-12-02 14:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-01 15:00:00+00:00"
+      "last_bar": "2026-12-02 14:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-12-01 15:00:00+00:00"
+      "last_bar": "2026-12-02 14:00:00+00:00"
     }
   }
 }
