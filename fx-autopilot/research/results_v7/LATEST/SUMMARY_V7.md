@@ -1,4 +1,4 @@
-# FX AUTOPILOT V7 研究結果（2026-11-28 05:09 UTC、データ〜2026-11-27 21:00:00+00:00）
+# FX AUTOPILOT V7 研究結果（2026-12-05 04:41 UTC、データ〜2026-12-04 21:00:00+00:00）
 
 **PAPER / BACKTEST のみ。利益を保証しません。** 事前登録: `config/research_plan_v7.yaml`
 
@@ -11,9 +11,9 @@
 
 | candidate | status | n_trades | net_return | cagr | profit_factor | sharpe | sortino | max_drawdown | expectancy_jpy | cost_per_trade_jpy | cost_ratio | max_consecutive_losses | positive_year_ratio | max_single_year_share | ret_A | ret_B | stress_pf | positive_pairs | max_regime_share | dsr | param_changes | gate_fail |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| v7_cm_monthly | REJECTED | 125 | +19.6% | +1.4% | 1.45 | 0.23 | 0.32 | -21.7% | 2,256 | 132 | 0.08 | 11 | 62% | 31% | -2.1% | +22.1% | 1.19 | 3 | 37% | 0.68 | 1 | sharpe, subperiod_not_positive, few_positive_pairs, top5_trade_dependence, top1_trade_dependence |
-| v7_carry_monthly | REJECTED | 57 | -0.2% | -0.0% | 1.32 | 0.04 | 0.05 | -18.6% | 1,760 | 67 | — | 7 | 38% | 35% | -10.2% | +11.1% | 0.95 | 5 | 94% | 0.42 | 2 | trades, sharpe, positive_years, subperiod_not_positive, fragile_to_cost_2x, few_positive_pairs, single_regime_dependence, deflated_sharpe, top5_trade_dependence, top1_trade_dependence |
-| v7_ccv_monthly | REJECTED | 98 | -5.5% | -0.4% | 0.80 | -0.06 | -0.08 | -19.1% | -1,073 | 98 | — | 10 | 38% | 30% | -8.8% | +3.6% | 0.61 | 4 | 100% | 0.29 | 2 | trades, profit_factor, sharpe, positive_years, subperiod_not_positive, fragile_to_cost_2x, few_positive_pairs, single_regime_dependence, deflated_sharpe, top5_trade_dependence, top1_trade_dependence |
+| v7_cm_monthly | REJECTED | 127 | +22.0% | +1.6% | 1.49 | 0.25 | 0.34 | -21.7% | 2,433 | 130 | 0.07 | 11 | 62% | 29% | -2.1% | +24.6% | 1.23 | 3 | 37% | 0.70 | 1 | sharpe, subperiod_not_positive, few_positive_pairs, top5_trade_dependence, top1_trade_dependence |
+| v7_carry_monthly | REJECTED | 57 | +1.3% | +0.1% | 1.35 | 0.05 | 0.07 | -18.6% | 1,936 | 67 | — | 7 | 38% | 34% | -10.2% | +12.8% | 0.98 | 6 | 90% | 0.43 | 2 | trades, sharpe, positive_years, subperiod_not_positive, fragile_to_cost_2x, few_positive_pairs, single_regime_dependence, deflated_sharpe, top5_trade_dependence, top1_trade_dependence |
+| v7_ccv_monthly | REJECTED | 100 | -3.7% | -0.3% | 0.83 | -0.03 | -0.04 | -19.1% | -853 | 96 | — | 10 | 38% | 26% | -8.8% | +5.5% | 0.65 | 4 | 100% | 0.32 | 2 | profit_factor, sharpe, positive_years, subperiod_not_positive, fragile_to_cost_2x, few_positive_pairs, single_regime_dependence, deflated_sharpe, top5_trade_dependence, top1_trade_dependence |
 
 ret_A = 2014〜2021、ret_B = 2022〜2026（部分年）。max_single_year_share = プラス年の利益に占める最大年の割合（40% 超は単年依存）。
 
@@ -21,9 +21,9 @@ ret_A = 2014〜2021、ret_B = 2022〜2026（部分年）。max_single_year_share
 
 | candidate | status | n_trades | diag_top1_share | diag_top5_share | diag_pnl_ex_top5 | diag_pf_ex_top5 | diag_swap_share | diag_ret_2024_2026 |
 |---|---|---|---|---|---|---|---|---|
-| v7_ccv_monthly | REJECTED | 98 | — | — | -346,189 | 0.33 | — | +1.6% |
-| v7_cm_monthly | REJECTED | 125 | 57% | 155% | -154,118 | 0.76 | 35% | +10.4% |
-| v7_carry_monthly | REJECTED | 57 | 87% | 272% | -172,237 | 0.45 | 136% | +13.7% |
+| v7_ccv_monthly | REJECTED | 100 | — | — | -325,536 | 0.37 | — | +3.5% |
+| v7_cm_monthly | REJECTED | 127 | 52% | 141% | -127,147 | 0.80 | 32% | +12.6% |
+| v7_carry_monthly | REJECTED | 57 | 79% | 248% | -163,248 | 0.48 | 124% | +15.4% |
 
 上位 5 トレードを除くと赤字になる候補は、少数の大相場（例: 2022 年の円安）に依存している可能性が高い。
 
@@ -43,7 +43,7 @@ ret_A = 2014〜2021、ret_B = 2022〜2026（部分年）。max_single_year_share
 | 2023.0 | +3.3% | -2.7% | -0.0% |
 | 2024.0 | -1.8% | +4.8% | +12.0% |
 | 2025.0 | +2.0% | +3.5% | -5.8% |
-| 2026.0 | +1.5% | +1.8% | +7.8% |
+| 2026.0 | +3.3% | +3.8% | +9.3% |
 
 ## 年別 Profit Factor（WF OOS）
 
@@ -57,78 +57,78 @@ ret_A = 2014〜2021、ret_B = 2022〜2026（部分年）。max_single_year_share
 | 2019.0 | 0.16 | 0.31 | 0.00 |
 | 2020.0 | 0.42 | 0.16 | 0.07 |
 | 2021.0 | 2.00 | 20.14 | 0.27 |
-| 2022.0 | 1.69 | 1.53 | 3.13 |
+| 2022.0 | 1.69 | 1.53 | 3.15 |
 | 2023.0 | 0.39 | 1.06 | 0.22 |
 | 2024.0 | 0.33 | 0.63 | 0.00 |
-| 2025.0 | 3.22 | 19.69 | 1.34 |
-| 2026.0 | 1.48 | 1.28 | — |
+| 2025.0 | 3.27 | 20.12 | 1.45 |
+| 2026.0 | 2.23 | 1.93 | — |
 
 ## 通貨ペア別（WF OOS）
 
 | candidate | pair | trades | pnl_jpy | profit_factor | win_rate | avg_cost_jpy | swap_jpy |
 |---|---|---|---|---|---|---|---|
-| v7_ccv_monthly | AUDJPY | 10 | -62,099 | 0.26 | 10% | 45 | +15,461 |
+| v7_ccv_monthly | AUDJPY | 10 | -62,858 | 0.25 | 10% | 45 | +15,591 |
 | v7_ccv_monthly | AUDUSD | 12 | -44,456 | 0.36 | 17% | 138 | -7,953 |
 | v7_ccv_monthly | EURJPY | 8 | -2,325 | 0.96 | 25% | 148 | +10,484 |
-| v7_ccv_monthly | EURUSD | 10 | +78,204 | 3.41 | 40% | 52 | +550 |
+| v7_ccv_monthly | EURUSD | 10 | +83,725 | 3.58 | 40% | 52 | +660 |
 | v7_ccv_monthly | GBPJPY | 10 | +34,281 | 1.70 | 40% | 100 | +774 |
 | v7_ccv_monthly | GBPUSD | 8 | -24,739 | 0.28 | 25% | 65 | -5,333 |
-| v7_ccv_monthly | NZDUSD | 15 | -74,537 | 0.23 | 20% | 123 | -4,005 |
-| v7_ccv_monthly | USDCAD | 7 | -47,563 | 0.02 | 14% | 105 | -2,005 |
-| v7_ccv_monthly | USDCHF | 8 | +12,834 | 1.70 | 38% | 136 | +13,578 |
-| v7_ccv_monthly | USDJPY | 10 | +25,232 | 2.13 | 40% | 58 | +14,898 |
-| v7_cm_monthly | AUDJPY | 16 | -61,042 | 0.54 | 25% | 158 | +20,010 |
+| v7_ccv_monthly | NZDUSD | 15 | -67,516 | 0.30 | 20% | 123 | -4,016 |
+| v7_ccv_monthly | USDCAD | 8 | -47,723 | 0.02 | 12% | 98 | -1,960 |
+| v7_ccv_monthly | USDCHF | 8 | +19,143 | 2.04 | 38% | 136 | +13,773 |
+| v7_ccv_monthly | USDJPY | 11 | +27,195 | 2.19 | 36% | 54 | +15,082 |
+| v7_cm_monthly | AUDJPY | 16 | -58,650 | 0.55 | 25% | 158 | +20,047 |
 | v7_cm_monthly | AUDUSD | 12 | -29,935 | 0.41 | 42% | 120 | -1,776 |
 | v7_cm_monthly | EURJPY | 11 | -20,944 | 0.70 | 36% | 93 | +3,947 |
-| v7_cm_monthly | EURUSD | 8 | +238,456 | 14.15 | 62% | 72 | +9,348 |
+| v7_cm_monthly | EURUSD | 8 | +245,817 | 14.56 | 62% | 72 | +9,494 |
 | v7_cm_monthly | GBPJPY | 15 | +180,666 | 9.70 | 80% | 161 | +15,911 |
 | v7_cm_monthly | GBPUSD | 12 | -39,229 | 0.40 | 33% | 69 | -372 |
-| v7_cm_monthly | NZDUSD | 12 | -28,827 | 0.59 | 42% | 223 | +2,097 |
-| v7_cm_monthly | USDCAD | 11 | -53,811 | 0.20 | 36% | 198 | -671 |
-| v7_cm_monthly | USDCHF | 15 | -55,499 | 0.37 | 27% | 115 | +23,553 |
-| v7_cm_monthly | USDJPY | 13 | +152,150 | 4.04 | 38% | 82 | +26,036 |
+| v7_cm_monthly | NZDUSD | 12 | -20,402 | 0.71 | 42% | 223 | +2,084 |
+| v7_cm_monthly | USDCAD | 12 | -53,918 | 0.20 | 33% | 184 | -641 |
+| v7_cm_monthly | USDCHF | 15 | -46,035 | 0.48 | 27% | 115 | +23,845 |
+| v7_cm_monthly | USDJPY | 14 | +151,587 | 3.99 | 36% | 78 | +26,163 |
 | v7_carry_monthly | AUDJPY | 5 | -46,622 | 0.00 | 0% | 46 | +7,761 |
 | v7_carry_monthly | AUDUSD | 9 | -2,880 | 0.93 | 44% | 89 | +2,073 |
 | v7_carry_monthly | EURJPY | 6 | -6,323 | 0.88 | 17% | 76 | +5,878 |
 | v7_carry_monthly | EURUSD | 6 | +43,744 | 2.01 | 17% | 60 | +14,902 |
-| v7_carry_monthly | GBPJPY | 4 | +67,921 | 8.35 | 75% | 73 | +20,739 |
+| v7_carry_monthly | GBPJPY | 4 | +67,733 | 8.33 | 75% | 73 | +20,780 |
 | v7_carry_monthly | GBPUSD | 4 | +8,355 | 1.36 | 25% | 40 | +1,913 |
-| v7_carry_monthly | NZDUSD | 5 | +13,490 | 1.49 | 40% | 85 | +1,428 |
-| v7_carry_monthly | USDCAD | 7 | -24,341 | 0.45 | 43% | 53 | +1,382 |
-| v7_carry_monthly | USDCHF | 7 | -2,096 | 0.86 | 29% | 79 | +53,443 |
-| v7_carry_monthly | USDJPY | 4 | +49,088 | 4.57 | 50% | 43 | +26,571 |
+| v7_carry_monthly | NZDUSD | 5 | +16,391 | 1.60 | 40% | 85 | +1,423 |
+| v7_carry_monthly | USDCAD | 7 | -24,562 | 0.45 | 43% | 53 | +1,424 |
+| v7_carry_monthly | USDCHF | 7 | +4,213 | 1.29 | 29% | 79 | +53,638 |
+| v7_carry_monthly | USDJPY | 4 | +50,281 | 4.66 | 50% | 43 | +26,615 |
 
 ## レジーム別（WF OOS、エントリー時点の 4H レジーム / 月次の方向・ボラ）
 
 | candidate | dimension | state | trades | pnl_jpy | win_rate | profit_factor |
 |---|---|---|---|---|---|---|
 | v7_ccv_monthly | regime4h | HIGH_VOL | 10 | +36,122 | 20% | 1.62 |
-| v7_ccv_monthly | regime4h | NEUTRAL | 27 | -99,381 | 22% | 0.39 |
-| v7_ccv_monthly | regime4h | RANGE | 29 | -25,469 | 31% | 0.82 |
-| v7_ccv_monthly | regime4h | TREND | 32 | -16,439 | 28% | 0.89 |
-| v7_ccv_monthly | month_dir | DOWN | 18 | -52,976 | 17% | 0.60 |
-| v7_ccv_monthly | month_dir | FLAT | 56 | -7,507 | 27% | 0.97 |
-| v7_ccv_monthly | month_dir | UP | 24 | -44,684 | 33% | 0.65 |
+| v7_ccv_monthly | regime4h | NEUTRAL | 27 | -93,119 | 22% | 0.43 |
+| v7_ccv_monthly | regime4h | RANGE | 30 | -17,725 | 30% | 0.87 |
+| v7_ccv_monthly | regime4h | TREND | 33 | -10,551 | 27% | 0.93 |
+| v7_ccv_monthly | month_dir | DOWN | 19 | -27,814 | 21% | 0.79 |
+| v7_ccv_monthly | month_dir | FLAT | 57 | -19,085 | 25% | 0.93 |
+| v7_ccv_monthly | month_dir | UP | 24 | -38,374 | 33% | 0.70 |
 | v7_ccv_monthly | month_vol | HIGH_VOL | 22 | +29,066 | 18% | 1.33 |
-| v7_ccv_monthly | month_vol | LOW_VOL | 76 | -134,233 | 29% | 0.69 |
+| v7_ccv_monthly | month_vol | LOW_VOL | 78 | -114,339 | 28% | 0.73 |
 | v7_cm_monthly | regime4h | HIGH_VOL | 13 | +110,244 | 62% | 3.89 |
-| v7_cm_monthly | regime4h | NEUTRAL | 26 | -50,327 | 38% | 0.58 |
-| v7_cm_monthly | regime4h | RANGE | 34 | +122,431 | 47% | 1.83 |
-| v7_cm_monthly | regime4h | TREND | 52 | +99,637 | 35% | 1.30 |
-| v7_cm_monthly | month_dir | DOWN | 25 | +110,699 | 36% | 1.59 |
-| v7_cm_monthly | month_dir | FLAT | 69 | -17,596 | 39% | 0.94 |
-| v7_cm_monthly | month_dir | UP | 31 | +188,881 | 52% | 2.39 |
+| v7_cm_monthly | regime4h | NEUTRAL | 26 | -39,511 | 38% | 0.67 |
+| v7_cm_monthly | regime4h | RANGE | 35 | +129,685 | 46% | 1.88 |
+| v7_cm_monthly | regime4h | TREND | 53 | +108,538 | 34% | 1.33 |
+| v7_cm_monthly | month_dir | DOWN | 26 | +143,312 | 38% | 1.76 |
+| v7_cm_monthly | month_dir | FLAT | 70 | -32,702 | 37% | 0.89 |
+| v7_cm_monthly | month_dir | UP | 31 | +198,346 | 52% | 2.46 |
 | v7_cm_monthly | month_vol | HIGH_VOL | 36 | -8,942 | 31% | 0.95 |
-| v7_cm_monthly | month_vol | LOW_VOL | 89 | +290,926 | 46% | 1.66 |
-| v7_carry_monthly | regime4h | HIGH_VOL | 13 | +160,010 | 46% | 3.10 |
+| v7_cm_monthly | month_vol | LOW_VOL | 91 | +317,898 | 45% | 1.72 |
+| v7_carry_monthly | regime4h | HIGH_VOL | 13 | +161,014 | 46% | 3.12 |
 | v7_carry_monthly | regime4h | NEUTRAL | 15 | -72,340 | 13% | 0.10 |
-| v7_carry_monthly | regime4h | RANGE | 17 | -10,482 | 24% | 0.90 |
-| v7_carry_monthly | regime4h | TREND | 30 | +11,039 | 40% | 1.08 |
-| v7_carry_monthly | month_dir | DOWN | 11 | +42,496 | 36% | 1.67 |
-| v7_carry_monthly | month_dir | FLAT | 42 | -45,680 | 26% | 0.83 |
-| v7_carry_monthly | month_dir | UP | 22 | +91,411 | 41% | 2.13 |
-| v7_carry_monthly | month_vol | HIGH_VOL | 36 | +91,023 | 36% | 1.47 |
-| v7_carry_monthly | month_vol | LOW_VOL | 39 | -2,797 | 28% | 0.99 |
+| v7_carry_monthly | regime4h | RANGE | 17 | -7,582 | 24% | 0.93 |
+| v7_carry_monthly | regime4h | TREND | 30 | +17,128 | 40% | 1.12 |
+| v7_carry_monthly | month_dir | DOWN | 11 | +43,688 | 36% | 1.69 |
+| v7_carry_monthly | month_dir | FLAT | 42 | -45,901 | 26% | 0.83 |
+| v7_carry_monthly | month_dir | UP | 22 | +100,433 | 41% | 2.25 |
+| v7_carry_monthly | month_vol | HIGH_VOL | 36 | +92,028 | 36% | 1.48 |
+| v7_carry_monthly | month_vol | LOW_VOL | 39 | +6,192 | 28% | 1.03 |
 
 ## LOCK（V2・PAPER Forward 用）
 
@@ -157,10 +157,10 @@ CHF     202     2026-10         0.034             0.066            0.353
 ## データ品質: Dukascopy と米連銀 H.10 正午レートの突き合わせ（日次）
 
   pair  days  median_abs_diff_pct  p99_abs_diff_pct  max_abs_diff_pct  days_gt_0_5pct  days_gt_1pct  worst_day
-USDJPY  4224               0.0219            0.2986             1.156               9             1 2013-06-06
-EURUSD  4224               0.0254            0.3172             0.884               9             0 2011-10-07
-GBPUSD  4224               0.0255            0.3171             1.817              11             1 2020-03-18
-AUDUSD  4224               0.0303            0.3765             1.172              20             3 2020-03-12
-NZDUSD  4224               0.0361            0.3991             1.450              23             2 2011-08-05
-USDCAD  4224               0.0248            0.2944             0.895               9             0 2020-03-12
-USDCHF  4224               0.0276            0.3098             1.041               8             1 2011-10-07
+USDJPY  4225               0.0219            0.2986             1.156               9             1 2013-06-06
+EURUSD  4225               0.0254            0.3171             0.884               9             0 2011-10-07
+GBPUSD  4225               0.0255            0.3171             1.817              11             1 2020-03-18
+AUDUSD  4225               0.0303            0.3765             1.172              20             3 2020-03-12
+NZDUSD  4225               0.0361            0.3990             1.450              23             2 2011-08-05
+USDCAD  4225               0.0248            0.2944             0.895               9             0 2020-03-12
+USDCHF  4225               0.0276            0.3098             1.041               8             1 2011-10-07
