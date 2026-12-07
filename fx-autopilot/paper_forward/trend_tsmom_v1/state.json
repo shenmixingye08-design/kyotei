@@ -1,14 +1,14 @@
 {
   "spec_id": "trend_tsmom_v1",
   "spec_hash": "12e018ee5dcdf9aa51cc80cfba7f73a00db6784b0db219a74d64837f692a2899",
-  "last_bar": "2026-12-07 07:00:00+00:00",
+  "last_bar": "2026-12-07 22:00:00+00:00",
   "started_at": "2026-09-25T12:21:56.325930+00:00",
   "start": "2026-09-25 12:17:20.622616+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1218,
+  "bars_processed": 1233,
   "risk_state": {
-    "equity": 1060214.4453245564,
+    "equity": 1056309.9005180502,
     "hwm": 1065290.7449992143,
     "day_key": "2026-12-07",
     "week_key": "2026-W50",
@@ -19,7 +19,7 @@
     "broker_connected": true
   },
   "broker_state": {
-    "cash": 1053396.4453245567,
+    "cash": 1053414.03851805,
     "positions": {
       "USDJPY": {
         "client_order_id": "6a76e5b407a0e91f283ac16a",
@@ -31,18 +31,66 @@
         "tp": null,
         "trail": null,
         "max_bars": 240.0,
-        "bars": 118,
+        "bars": 132,
         "best_close": 161.42950000000002,
         "cost_spread": 17.499999999984084,
         "cost_slip": 14.0,
         "commission": 0.0,
-        "swap": 458.3101609589041,
+        "swap": 523.6654092465753,
         "equity_at_entry": 1050844.2671785979,
         "risk_jpy": 4787.524434944392,
         "notional_jpy": 1117732.0,
         "signal_time": "2026-11-30 08:00:00+00:00",
         "sl_initial": 158.9970679378651,
         "entry_spread_pips": 0.49999999999954525,
+        "slippage_pips": 0.2
+      },
+      "EURUSD": {
+        "client_order_id": "ad6538f659440dd7e7fbb768",
+        "side": -1,
+        "units": 4000.0,
+        "entry_time": "2026-12-07 09:00:00+00:00",
+        "entry_price": 1.0851500000000003,
+        "sl": 1.0921880108242912,
+        "tp": null,
+        "trail": null,
+        "max_bars": 240.0,
+        "bars": 14,
+        "best_close": 1.08498,
+        "cost_spread": 12.842039999941557,
+        "cost_slip": 12.842040000000003,
+        "commission": 0.0,
+        "swap": 11.94051369863013,
+        "equity_at_entry": 1059297.4453245567,
+        "risk_jpy": 4519.120826298787,
+        "notional_jpy": 696808.0,
+        "signal_time": "2026-12-07 08:00:00+00:00",
+        "sl_initial": 1.0921880108242912,
+        "entry_spread_pips": 0.3999999999981796,
+        "slippage_pips": 0.2
+      },
+      "EURJPY": {
+        "client_order_id": "9614353e5a79ed5418c44732",
+        "side": -1,
+        "units": 5000.0,
+        "entry_time": "2026-12-07 09:00:00+00:00",
+        "entry_price": 174.195,
+        "sl": 175.25048592139217,
+        "tp": null,
+        "trail": null,
+        "max_bars": 240.0,
+        "bars": 13,
+        "best_close": 174.089,
+        "cost_spread": 20.000000000095497,
+        "cost_slip": 10.0,
+        "commission": 0.0,
+        "swap": -59.70256849315069,
+        "equity_at_entry": 1059297.4453245567,
+        "risk_jpy": 5277.429606960876,
+        "notional_jpy": 871010.0,
+        "signal_time": "2026-12-07 08:00:00+00:00",
+        "sl_initial": 175.25048592139217,
+        "entry_spread_pips": 0.8000000000038199,
         "slippage_pips": 0.2
       }
     },
@@ -63,7 +111,9 @@
       "6bc27f281364f1c051e749b8",
       "7fc4a679f426afcdc5491a3e",
       "8577a2ba10bd2044814ca69a",
+      "9614353e5a79ed5418c44732",
       "97eb43a9f01b947772d30c23",
+      "ad6538f659440dd7e7fbb768",
       "c038407b437483a3ef27a83b",
       "e1b1fecb2873e951a3c20267",
       "f27400f542b99eceb2851632"
@@ -71,19 +121,19 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-12-07 07:00:00+00:00"
+      "last_bar": "2026-12-07 21:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-07 07:00:00+00:00"
+      "last_bar": "2026-12-07 22:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-07 07:00:00+00:00"
+      "last_bar": "2026-12-07 21:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-07 07:00:00+00:00"
+      "last_bar": "2026-12-07 22:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-12-07 07:00:00+00:00"
+      "last_bar": "2026-12-07 21:00:00+00:00"
     }
   }
 }

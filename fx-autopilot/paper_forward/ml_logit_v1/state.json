@@ -1,14 +1,14 @@
 {
   "spec_id": "ml_logit_v1",
   "spec_hash": "69ea55c68335c65bfe185d83aac67a6a1e9543257da6977e6d6bd6ba39f17b5c",
-  "last_bar": "2026-12-07 07:00:00+00:00",
+  "last_bar": "2026-12-07 22:00:00+00:00",
   "started_at": "2026-09-25T12:21:29.832597+00:00",
   "start": "2026-09-25 12:17:20.633060+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1218,
+  "bars_processed": 1233,
   "risk_state": {
-    "equity": 1005426.3943343699,
+    "equity": 1007211.3943343691,
     "hwm": 1010740.0867594111,
     "day_key": "2026-12-07",
     "week_key": "2026-W50",
@@ -19,15 +19,17 @@
     "broker_connected": true
   },
   "broker_state": {
-    "cash": 1005426.3943343699,
+    "cash": 1007211.3943343691,
     "positions": {},
     "pending": [],
     "client_ids": [
+      "1413c39ecdbab3e3135c3b3b",
       "1f9594bcb05ee2c8784bd330",
       "242d0e9e0d4c754f4efc32de",
       "36e9ced39510686949f82a0d",
       "62d9101583c9d4339b000376",
       "6d8cd3da661147a83f810281",
+      "948cb4c64d113aace41a31af",
       "cb73e4b4dc0c3f97a1a0527f",
       "db0efd486aab60e606704415",
       "e0771eac4181db02fbe24656"
@@ -35,19 +37,19 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-12-07 07:00:00+00:00"
+      "last_bar": "2026-12-07 21:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-07 07:00:00+00:00"
+      "last_bar": "2026-12-07 22:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-07 07:00:00+00:00"
+      "last_bar": "2026-12-07 21:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-07 07:00:00+00:00"
+      "last_bar": "2026-12-07 22:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-12-07 07:00:00+00:00"
+      "last_bar": "2026-12-07 21:00:00+00:00"
     }
   }
 }
