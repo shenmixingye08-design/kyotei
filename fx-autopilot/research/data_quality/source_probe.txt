@@ -1,5 +1,6 @@
-probe 200 0.330714s https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS
-probe 200 0.112774s https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01USM156N
-probe 200 0.538343s https://api.db.nomics.world/v22/providers
-probe 200 0.230007s https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.STES
-probe 200 14.129197s https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=1
+probe 200 0.094209s https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS
+probe 200 0.048070s https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01USM156N
+probe 200 0.626853s https://api.db.nomics.world/v22/providers
+probe 200 0.676830s https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.STES
+probe 000 20.001322s https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=1
+probe FAIL https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=1
