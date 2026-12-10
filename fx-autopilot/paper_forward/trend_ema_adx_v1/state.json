@@ -1,14 +1,14 @@
 {
   "spec_id": "trend_ema_adx_v1",
   "spec_hash": "8fcf2bce96b78a30ed6b090780b7b408ec3fbfba864e546df4248966bf2d1a9e",
-  "last_bar": "2026-12-10 02:00:00+00:00",
+  "last_bar": "2026-12-10 17:00:00+00:00",
   "started_at": "2026-09-25T12:21:55.805194+00:00",
   "start": "2026-09-25 12:17:20.618233+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1285,
+  "bars_processed": 1300,
   "risk_state": {
-    "equity": 971371.3102543784,
+    "equity": 980453.0047243779,
     "hwm": 1000000.0,
     "day_key": "2026-12-10",
     "week_key": "2026-W50",
@@ -20,7 +20,56 @@
   },
   "broker_state": {
     "cash": 971371.3102543784,
-    "positions": {},
+    "positions": {
+      "EURUSD": {
+        "client_order_id": "74cb0f39018608e54b3bff9e",
+        "side": -1,
+        "units": 8000.0,
+        "entry_time": "2026-12-10 12:00:00+00:00",
+        "entry_price": 1.08608,
+        "sl": 1.0856472638483925,
+        "tp": null,
+        "trail": 0.005755739925067095,
+        "max_bars": null,
+        "bars": 6,
+        "best_close": 1.0781300000000003,
+        "cost_spread": 19.343280000126725,
+        "cost_slip": 25.791040000000002,
+        "commission": 0.0,
+        "swap": 0.0,
+        "equity_at_entry": 971371.3102543784,
+        "risk_jpy": 4638.953707406327,
+        "notional_jpy": 1400576.0,
+        "signal_time": "2026-12-10 11:00:00+00:00",
+        "sl_initial": 1.089677337453167,
+        "entry_spread_pips": 0.30000000000196536,
+        "slippage_pips": 0.2
+      },
+      "GBPUSD": {
+        "client_order_id": "9da8f5095537182dd8d5c682",
+        "side": -1,
+        "units": 5000.0,
+        "entry_time": "2026-12-10 16:00:00+00:00",
+        "entry_price": 1.29308,
+        "sl": 1.2983155885562132,
+        "tp": null,
+        "trail": 0.008376941689941082,
+        "max_bars": null,
+        "bars": 2,
+        "best_close": 1.2929700000000002,
+        "cost_spread": 40.42937500008532,
+        "cost_slip": 16.17175,
+        "commission": 0.0,
+        "swap": 0.0,
+        "equity_at_entry": 981637.1371543778,
+        "risk_jpy": 4233.431461697022,
+        "notional_jpy": 1045620.8826875,
+        "signal_time": "2026-12-10 15:00:00+00:00",
+        "sl_initial": 1.2983155885562132,
+        "entry_spread_pips": 1.0000000000021103,
+        "slippage_pips": 0.2
+      }
+    },
     "pending": [],
     "client_ids": [
       "01713de92f38b999c7943da6",
@@ -55,6 +104,7 @@
       "6e5962a3185e26dfde3fd85a",
       "6eae175128bfc6e778dfe617",
       "734c09cc072e842ecd3001bc",
+      "74cb0f39018608e54b3bff9e",
       "825860fab658dcebb42b5bfb",
       "84c4e52069e34af7442e607a",
       "857189317cb2b8edada06fff",
@@ -65,6 +115,7 @@
       "90b5fe1e1affb714092c90ed",
       "9384b1fb4bfead0e643328f2",
       "96058e7f1e695fd9484b8418",
+      "9da8f5095537182dd8d5c682",
       "9edd5597f96b2aad242d97b7",
       "a981ed2103f0dc1edc240f58",
       "ab65a2c8cc62b57b73f192b0",
@@ -91,19 +142,19 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-12-10 02:00:00+00:00"
+      "last_bar": "2026-12-10 17:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-10 02:00:00+00:00"
+      "last_bar": "2026-12-10 17:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-10 02:00:00+00:00"
+      "last_bar": "2026-12-10 17:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-10 02:00:00+00:00"
+      "last_bar": "2026-12-10 17:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-12-10 02:00:00+00:00"
+      "last_bar": "2026-12-10 17:00:00+00:00"
     }
   }
 }
