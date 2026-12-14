@@ -1,19 +1,19 @@
 {
   "spec_id": "regime_switch_v1",
   "spec_hash": "acd1486f9282074212882f00f1a7fe7a0a9b84f761970c30da8cf03868f2dac2",
-  "last_bar": "2026-12-11 21:00:00+00:00",
+  "last_bar": "2026-12-14 08:00:00+00:00",
   "started_at": "2026-09-25T12:21:54.593686+00:00",
   "start": "2026-09-25 12:17:20.628812+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1328,
+  "bars_processed": 1339,
   "risk_state": {
     "equity": 997920.4269022008,
     "hwm": 1018332.8186687755,
-    "day_key": "2026-12-11",
-    "week_key": "2026-W50",
+    "day_key": "2026-12-14",
+    "week_key": "2026-W51",
     "day_start_equity": 997920.4269022008,
-    "week_start_equity": 1007108.242039682,
+    "week_start_equity": 997920.4269022008,
     "kill_switch": false,
     "kill_reason": "",
     "broker_connected": true
@@ -21,7 +21,62 @@
   "broker_state": {
     "cash": 997920.4269022008,
     "positions": {},
-    "pending": [],
+    "pending": [
+      {
+        "client_order_id": "5c9fb46d0619c7cafd78cc66",
+        "pair": "USDJPY",
+        "side": 1,
+        "units": 12000.0,
+        "kind": "MARKET",
+        "sl": 0.3846650466452902,
+        "tp": null,
+        "trail": 0.512886728860387,
+        "max_bars": 240.0,
+        "reason": "entry",
+        "decided_at": "2026-12-14 08:00:00+00:00",
+        "meta": {
+          "risk_jpy": 4615.980559743482,
+          "checks": {
+            "ok": true,
+            "value": {
+              "units": 12000,
+              "risk_jpy": 4615.98,
+              "notional_jpy": 1941534.0,
+              "lev_after": 1.946,
+              "cap_leverage_units": 30839,
+              "cap_currency_units": 18503
+            }
+          }
+        }
+      },
+      {
+        "client_order_id": "27d92eae568f99daefdcb4f3",
+        "pair": "AUDUSD",
+        "side": -1,
+        "units": 10000.0,
+        "kind": "MARKET",
+        "sl": 0.003081601442039913,
+        "tp": null,
+        "trail": 0.0041088019227198845,
+        "max_bars": 240.0,
+        "reason": "entry",
+        "decided_at": "2026-12-14 08:00:00+00:00",
+        "meta": {
+          "risk_jpy": 4985.861645141267,
+          "checks": {
+            "ok": true,
+            "value": {
+              "units": 10000,
+              "risk_jpy": 4985.86,
+              "notional_jpy": 1051785.6,
+              "lev_after": 3.0,
+              "cap_leverage_units": 28980,
+              "cap_currency_units": 10004
+            }
+          }
+        }
+      }
+    ],
     "client_ids": [
       "089594833813fa5dfe8a6f68",
       "096562cf7941341192a68266",
@@ -36,6 +91,7 @@
       "1addb6d2daa61c4b79036371",
       "1fca593486347b0acfcf38bb",
       "249ae3329d95a6b85d4fd191",
+      "27d92eae568f99daefdcb4f3",
       "2a216528cec65e4dfc0e6033",
       "2aed952cd72aa8c211d0c679",
       "2c490cad947a5e60baccc616",
@@ -65,6 +121,7 @@
       "58dc1f8ce33cad7d008cb22f",
       "59a3e134dab74c59168c149d",
       "5a43426d3dbb6891d2d64bd4",
+      "5c9fb46d0619c7cafd78cc66",
       "6601e1f0f1502118b88ba2bc",
       "69953e61b1be2d4ca2d2dd7b",
       "6abbc15159a7fa7891ed9100",
@@ -132,19 +189,19 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-12-11 21:00:00+00:00"
+      "last_bar": "2026-12-14 08:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-11 21:00:00+00:00"
+      "last_bar": "2026-12-14 08:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-11 21:00:00+00:00"
+      "last_bar": "2026-12-14 08:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-11 21:00:00+00:00"
+      "last_bar": "2026-12-14 08:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-12-11 21:00:00+00:00"
+      "last_bar": "2026-12-14 08:00:00+00:00"
     }
   }
 }
