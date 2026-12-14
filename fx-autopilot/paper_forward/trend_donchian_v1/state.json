@@ -1,14 +1,14 @@
 {
   "spec_id": "trend_donchian_v1",
   "spec_hash": "f0784445d3657e74d0647a828e8b1fd1d71f20570a842cb3f4e895c4d0b80b76",
-  "last_bar": "2026-12-14 08:00:00+00:00",
+  "last_bar": "2026-12-14 13:00:00+00:00",
   "started_at": "2026-09-25T12:21:55.347645+00:00",
   "start": "2026-09-25 12:17:20.620481+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1339,
+  "bars_processed": 1344,
   "risk_state": {
-    "equity": 1014093.9371972275,
+    "equity": 1016636.0807022275,
     "hwm": 1022635.6193662074,
     "day_key": "2026-12-14",
     "week_key": "2026-W51",
@@ -31,7 +31,7 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 632,
+        "bars": 637,
         "best_close": 0.64849,
         "cost_spread": 50.47664000005048,
         "cost_slip": 25.238319999999998,
@@ -55,8 +55,8 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 206,
-        "best_close": 161.7945,
+        "bars": 211,
+        "best_close": 161.96800000000002,
         "cost_spread": 10.000000000047748,
         "cost_slip": 20.0,
         "commission": 0.0,
@@ -79,8 +79,8 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 1,
-        "best_close": 1.28891,
+        "bars": 6,
+        "best_close": 1.28736,
         "cost_spread": 16.165750000034116,
         "cost_slip": 6.4663,
         "commission": 0.0,
@@ -137,19 +137,19 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-12-14 08:00:00+00:00"
+      "last_bar": "2026-12-14 13:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-14 08:00:00+00:00"
+      "last_bar": "2026-12-14 13:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-14 08:00:00+00:00"
+      "last_bar": "2026-12-14 13:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-14 08:00:00+00:00"
+      "last_bar": "2026-12-14 13:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-12-14 08:00:00+00:00"
+      "last_bar": "2026-12-14 13:00:00+00:00"
     }
   }
 }
