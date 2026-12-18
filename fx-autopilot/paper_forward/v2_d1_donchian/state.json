@@ -1,14 +1,14 @@
 {
   "spec_id": "v2_d1_donchian",
   "spec_hash": "ac202f04df06cccd1002ed8131d3abc760b219d63256f40e9a4c632545e1871a",
-  "last_bar": "2026-12-18 08:00:00+00:00",
+  "last_bar": "2026-12-18 16:00:00+00:00",
   "started_at": "2026-09-25T13:18:52.303005+00:00",
   "start": "2026-09-25 13:17:49.277587+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1434,
+  "bars_processed": 1442,
   "risk_state": {
-    "equity": 1023950.6768688374,
+    "equity": 1024261.0074138375,
     "hwm": 1028646.8109275952,
     "day_key": "2026-12-18",
     "week_key": "2026-W51",
@@ -31,7 +31,7 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 702,
+        "bars": 710,
         "best_close": 0.637715,
         "cost_spread": 12.678760000012682,
         "cost_slip": 6.339380000000001,
@@ -55,7 +55,7 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 630,
+        "bars": 638,
         "best_close": 1.0663300000000002,
         "cost_spread": 3.996399999990686,
         "cost_slip": 3.19712,
@@ -79,7 +79,7 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 488,
+        "bars": 496,
         "best_close": 1.273025,
         "cost_spread": 7.983525000016848,
         "cost_slip": 3.19341,
@@ -103,7 +103,7 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 462,
+        "bars": 470,
         "best_close": 172.538,
         "cost_spread": 4.500000000007276,
         "cost_slip": 2.0,
@@ -128,19 +128,19 @@
   },
   "mgmt": {
     "AUDUSD": {
-      "last_bar": "2026-12-18 08:00:00+00:00"
+      "last_bar": "2026-12-18 16:00:00+00:00"
     },
     "USDJPY": {
-      "last_bar": "2026-12-18 08:00:00+00:00"
+      "last_bar": "2026-12-18 16:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-18 08:00:00+00:00"
+      "last_bar": "2026-12-18 16:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-18 08:00:00+00:00"
+      "last_bar": "2026-12-18 16:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-18 08:00:00+00:00"
+      "last_bar": "2026-12-18 16:00:00+00:00"
     }
   }
 }
