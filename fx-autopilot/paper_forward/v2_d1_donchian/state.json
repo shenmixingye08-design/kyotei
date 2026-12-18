@@ -1,14 +1,14 @@
 {
   "spec_id": "v2_d1_donchian",
   "spec_hash": "ac202f04df06cccd1002ed8131d3abc760b219d63256f40e9a4c632545e1871a",
-  "last_bar": "2026-12-18 16:00:00+00:00",
+  "last_bar": "2026-12-18 21:00:00+00:00",
   "started_at": "2026-09-25T13:18:52.303005+00:00",
   "start": "2026-09-25 13:17:49.277587+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1442,
+  "bars_processed": 1447,
   "risk_state": {
-    "equity": 1024261.0074138375,
+    "equity": 1025487.8079464914,
     "hwm": 1028646.8109275952,
     "day_key": "2026-12-18",
     "week_key": "2026-W51",
@@ -19,7 +19,7 @@
     "broker_connected": true
   },
   "broker_state": {
-    "cash": 999315.9662688375,
+    "cash": 999293.7288814915,
     "positions": {
       "AUDUSD": {
         "client_order_id": "d28e39434bbd0cd68c364357",
@@ -31,12 +31,12 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 710,
+        "bars": 715,
         "best_close": 0.637715,
         "cost_spread": 12.678760000012682,
         "cost_slip": 6.339380000000001,
         "commission": 0.0,
-        "swap": -238.72027866708922,
+        "swap": -244.306832365531,
         "equity_at_entry": 1000000.0,
         "risk_jpy": 4668.8007757395235,
         "notional_jpy": 217561.18222000008,
@@ -55,12 +55,12 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 638,
+        "bars": 643,
         "best_close": 1.0663300000000002,
         "cost_spread": 3.996399999990686,
         "cost_slip": 3.19712,
         "commission": 0.0,
-        "swap": 116.67176369863009,
+        "swap": 119.62765410958899,
         "equity_at_entry": 1000426.9189453472,
         "risk_jpy": 3271.7375644017548,
         "notional_jpy": 177260.5,
@@ -79,12 +79,12 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 496,
+        "bars": 501,
         "best_close": 1.273025,
         "cost_spread": 7.983525000016848,
         "cost_slip": 3.19341,
         "commission": 0.0,
-        "swap": -227.8531271527312,
+        "swap": -235.63628956745723,
         "equity_at_entry": 1008144.3927905777,
         "risk_jpy": 3462.2931667030634,
         "notional_jpy": 209157.9764175,
@@ -103,12 +103,12 @@
         "tp": null,
         "trail": null,
         "max_bars": null,
-        "bars": 470,
+        "bars": 475,
         "best_close": 172.538,
         "cost_spread": 4.500000000007276,
         "cost_slip": 2.0,
         "commission": 0.0,
-        "swap": -334.13208904109587,
+        "swap": -345.95565068493147,
         "equity_at_entry": 1010033.0794015777,
         "risk_jpy": 3345.1750062328915,
         "notional_jpy": 173816.0,
@@ -128,19 +128,19 @@
   },
   "mgmt": {
     "AUDUSD": {
-      "last_bar": "2026-12-18 16:00:00+00:00"
+      "last_bar": "2026-12-18 21:00:00+00:00"
     },
     "USDJPY": {
-      "last_bar": "2026-12-18 16:00:00+00:00"
+      "last_bar": "2026-12-18 21:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-18 16:00:00+00:00"
+      "last_bar": "2026-12-18 21:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-18 16:00:00+00:00"
+      "last_bar": "2026-12-18 21:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-18 16:00:00+00:00"
+      "last_bar": "2026-12-18 21:00:00+00:00"
     }
   }
 }

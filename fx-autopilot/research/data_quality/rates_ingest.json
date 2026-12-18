@@ -1,6 +1,6 @@
 {
- "at": "2026-12-18 18:03:40.355911+00:00",
- "ok": 37,
+ "at": "2026-12-18 22:25:27.325898+00:00",
+ "ok": 36,
  "series": {
   "IR3TIB01USM156N": {
    "cached": true,
@@ -91,10 +91,8 @@
    "last": "2025-03-01"
   },
   "CPI_AUD": {
-   "source": "AUSCPIALLQINMEI(stale)",
-   "rows": 307,
-   "first": "1948-07-01",
-   "last": "2025-01-01"
+   "skipped": "source unreachable this run",
+   "stale_cache": true
   },
   "CPI_NZD": {
    "skipped": "source unreachable this run",
