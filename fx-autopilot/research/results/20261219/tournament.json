@@ -1,0 +1,1083 @@
+{
+  "updated_at": "2026-12-19T02:25:08.579936+00:00",
+  "champion": null,
+  "champion_note": "LOCK 後 PAPER Forward 合格の候補なし → Champion = CASH（取引しない）",
+  "challengers": [
+    "v2_trend_carry"
+  ],
+  "live_candidates": [],
+  "live_requires_user_approval": true,
+  "specs": [
+    {
+      "spec_id": "ml_lgbm_v1",
+      "status": "RESEARCH_ONLY",
+      "gate_b_fail": [
+        "gate_A_failed_all_pairs",
+        "test_profit_factor",
+        "test_sharpe",
+        "test_kill_switch",
+        "stress_2x_cost",
+        "forward_not_positive"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_not_positive",
+        "paper_backtest_divergence"
+      ],
+      "test_trades": "1165",
+      "test_pf": 0.939408,
+      "test_sharpe": -0.492809,
+      "test_mdd": -0.150822,
+      "test_halted": "2022-09-06 13:00:00+00:00",
+      "stress_pf": 0.876762,
+      "fwd_trades": "453",
+      "fwd_return": -0.096858,
+      "fwd_sharpe": -0.899115,
+      "fwd_mdd": -0.150052,
+      "paper_days": 60,
+      "paper_return": -0.14020173206620812,
+      "paper_sharpe": -6.4264885445289535,
+      "paper_trades": 182
+    },
+    {
+      "spec_id": "ml_logit_v1",
+      "status": "RESEARCH_ONLY",
+      "gate_b_fail": [
+        "gate_A_failed_all_pairs",
+        "test_profit_factor",
+        "test_sharpe",
+        "stress_2x_cost",
+        "forward_not_positive"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_trades": "514",
+      "test_pf": 1.015606,
+      "test_sharpe": 0.110977,
+      "test_mdd": -0.127108,
+      "test_halted": null,
+      "stress_pf": 0.909698,
+      "fwd_trades": "115",
+      "fwd_return": -0.024038,
+      "fwd_sharpe": -0.402506,
+      "fwd_mdd": -0.080473,
+      "paper_days": 60,
+      "paper_return": 0.008976510000000326,
+      "paper_sharpe": 2.273242610427807,
+      "paper_trades": 12
+    },
+    {
+      "spec_id": "mr_rsi_bb_v1",
+      "status": "RESEARCH_ONLY",
+      "gate_b_fail": [
+        "gate_A_failed_all_pairs",
+        "test_profit_factor",
+        "test_sharpe",
+        "test_kill_switch",
+        "stress_2x_cost",
+        "forward_not_positive"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_not_positive"
+      ],
+      "test_trades": "387",
+      "test_pf": 0.841556,
+      "test_sharpe": -0.745043,
+      "test_mdd": -0.153523,
+      "test_halted": "2023-06-27 14:00:00+00:00",
+      "stress_pf": 0.793019,
+      "fwd_trades": "328",
+      "fwd_return": -0.114285,
+      "fwd_sharpe": -1.152657,
+      "fwd_mdd": -0.13103,
+      "paper_days": 60,
+      "paper_return": -0.03148811000000051,
+      "paper_sharpe": -1.7418997312073745,
+      "paper_trades": 52
+    },
+    {
+      "spec_id": "mr_zscore_v1",
+      "status": "RESEARCH_ONLY",
+      "gate_b_fail": [
+        "gate_A_failed_all_pairs",
+        "test_profit_factor",
+        "test_sharpe",
+        "test_kill_switch",
+        "stress_2x_cost",
+        "forward_not_positive"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_backtest_divergence"
+      ],
+      "test_trades": "250",
+      "test_pf": 0.830637,
+      "test_sharpe": -0.612615,
+      "test_mdd": -0.154237,
+      "test_halted": "2022-10-26 07:00:00+00:00",
+      "stress_pf": 0.784962,
+      "fwd_trades": "291",
+      "fwd_return": -0.088246,
+      "fwd_sharpe": -0.702869,
+      "fwd_mdd": -0.151165,
+      "paper_days": 60,
+      "paper_return": 0.044463879999999456,
+      "paper_sharpe": 1.820021526002114,
+      "paper_trades": 74
+    },
+    {
+      "spec_id": "mtf_pullback_v1",
+      "status": "RESEARCH_ONLY",
+      "gate_b_fail": [
+        "gate_A_failed_all_pairs",
+        "test_profit_factor",
+        "test_sharpe",
+        "test_kill_switch",
+        "stress_2x_cost",
+        "forward_not_positive"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_backtest_divergence"
+      ],
+      "test_trades": "134",
+      "test_pf": 0.740853,
+      "test_sharpe": -0.924527,
+      "test_mdd": -0.150267,
+      "test_halted": "2023-05-29 11:00:00+00:00",
+      "stress_pf": 0.706499,
+      "fwd_trades": "126",
+      "fwd_return": -0.068515,
+      "fwd_sharpe": -0.868854,
+      "fwd_mdd": -0.103594,
+      "paper_days": 60,
+      "paper_return": 0.010081884036161837,
+      "paper_sharpe": 0.8287808639417752,
+      "paper_trades": 22
+    },
+    {
+      "spec_id": "regime_switch_v1",
+      "status": "RESEARCH_ONLY",
+      "gate_b_fail": [
+        "gate_A_failed_all_pairs",
+        "test_profit_factor",
+        "test_sharpe",
+        "test_kill_switch",
+        "stress_2x_cost",
+        "forward_not_positive"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3"
+      ],
+      "test_trades": "410",
+      "test_pf": 0.94068,
+      "test_sharpe": -0.186434,
+      "test_mdd": -0.15132,
+      "test_halted": "2023-03-29 12:00:00+00:00",
+      "stress_pf": 0.916687,
+      "fwd_trades": "195",
+      "fwd_return": -0.137887,
+      "fwd_sharpe": -1.163694,
+      "fwd_mdd": -0.150667,
+      "paper_days": 60,
+      "paper_return": 0.006156769034780352,
+      "paper_sharpe": 0.29105173151078173,
+      "paper_trades": 83
+    },
+    {
+      "spec_id": "trend_donchian_v1",
+      "status": "RESEARCH_ONLY",
+      "gate_b_fail": [
+        "gate_A_failed_all_pairs",
+        "test_kill_switch",
+        "forward_not_positive",
+        "test_forward_divergence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3"
+      ],
+      "test_trades": "112",
+      "test_pf": 1.483656,
+      "test_sharpe": 0.559378,
+      "test_mdd": -0.150853,
+      "test_halted": "2023-02-02 10:00:00+00:00",
+      "stress_pf": 1.407662,
+      "fwd_trades": "52",
+      "fwd_return": -0.136032,
+      "fwd_sharpe": -1.558911,
+      "fwd_mdd": -0.150224,
+      "paper_days": 60,
+      "paper_return": 0.013982571860574167,
+      "paper_sharpe": 0.6313092000655028,
+      "paper_trades": 26
+    },
+    {
+      "spec_id": "trend_ema_adx_v1",
+      "status": "RESEARCH_ONLY",
+      "gate_b_fail": [
+        "gate_A_failed_all_pairs",
+        "test_profit_factor",
+        "test_sharpe",
+        "test_kill_switch",
+        "stress_2x_cost",
+        "forward_not_positive"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_not_positive"
+      ],
+      "test_trades": "279",
+      "test_pf": 0.914237,
+      "test_sharpe": -0.210582,
+      "test_mdd": -0.152241,
+      "test_halted": "2022-12-19 16:00:00+00:00",
+      "stress_pf": 0.868416,
+      "fwd_trades": "303",
+      "fwd_return": -0.034601,
+      "fwd_sharpe": -0.164206,
+      "fwd_mdd": -0.150124,
+      "paper_days": 60,
+      "paper_return": -0.030127907139696264,
+      "paper_sharpe": -1.0728847916803423,
+      "paper_trades": 64
+    },
+    {
+      "spec_id": "trend_tsmom_v1",
+      "status": "RESEARCH_ONLY",
+      "gate_b_fail": [
+        "gate_A_failed_all_pairs",
+        "forward_not_positive"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_trades": "255",
+      "test_pf": 1.154903,
+      "test_sharpe": 0.50818,
+      "test_mdd": -0.07017,
+      "test_halted": null,
+      "stress_pf": 1.087354,
+      "fwd_trades": "97",
+      "fwd_return": -0.024864,
+      "fwd_sharpe": -0.258453,
+      "fwd_mdd": -0.104471,
+      "paper_days": 60,
+      "paper_return": 0.08198477999999998,
+      "paper_sharpe": 5.364466104869283,
+      "paper_trades": 11
+    },
+    {
+      "spec_id": "v10_carry_vix",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_not_positive",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.171799,
+      "paper_days": 59,
+      "paper_return": -0.006992720159132548,
+      "paper_sharpe": -1.2940057715936069,
+      "paper_trades": 7
+    },
+    {
+      "spec_id": "v11_intraday_region",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_not_positive"
+      ],
+      "test_sharpe": -1.167387,
+      "paper_days": 59,
+      "paper_return": -0.009783732833708925,
+      "paper_sharpe": -0.5507263364124636,
+      "paper_trades": 890
+    },
+    {
+      "spec_id": "v12_carry_timed",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "trades",
+        "sharpe",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.122585,
+      "paper_days": 59,
+      "paper_return": 0.04497008999999985,
+      "paper_sharpe": 2.978421354353225,
+      "paper_trades": 2
+    },
+    {
+      "spec_id": "v13_carry_ratemom",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.172087,
+      "paper_days": 59,
+      "paper_return": 0.02991224999999975,
+      "paper_sharpe": 3.339843816214305,
+      "paper_trades": 1
+    },
+    {
+      "spec_id": "v13_ratemom",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.177125,
+      "paper_days": 59,
+      "paper_return": 0.06610077999999908,
+      "paper_sharpe": 4.020011238803943,
+      "paper_trades": 1
+    },
+    {
+      "spec_id": "v14_term",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_not_positive",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.268266,
+      "paper_days": 59,
+      "paper_return": -0.013249190000000244,
+      "paper_sharpe": -1.6086461150040676,
+      "paper_trades": 6
+    },
+    {
+      "spec_id": "v14_term_ratemom",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.265515,
+      "paper_days": 59,
+      "paper_return": 0.054414569999999385,
+      "paper_sharpe": 4.032895880804783,
+      "paper_trades": 0
+    },
+    {
+      "spec_id": "v16_equity_rebal",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_not_positive",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.299149,
+      "paper_days": 59,
+      "paper_return": -0.0475229199999998,
+      "paper_sharpe": -4.565008972442855,
+      "paper_trades": 4
+    },
+    {
+      "spec_id": "v16_equity_rebal_carry",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_not_positive"
+      ],
+      "test_sharpe": -0.56587,
+      "paper_days": 59,
+      "paper_return": -0.00866169999999955,
+      "paper_sharpe": -1.052521493351118,
+      "paper_trades": 2
+    },
+    {
+      "spec_id": "v2_d1_donchian",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.258484,
+      "paper_days": 60,
+      "paper_return": 0.02548781000000022,
+      "paper_sharpe": 3.7176044996429125,
+      "paper_trades": 0
+    },
+    {
+      "spec_id": "v2_d1_tsmom",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "single_regime_dependence",
+        "deflated_sharpe"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.05857,
+      "paper_days": 60,
+      "paper_return": 0.059415100000000054,
+      "paper_sharpe": 2.6828024777936,
+      "paper_trades": 3
+    },
+    {
+      "spec_id": "v2_h4_ema",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_not_positive",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.103005,
+      "paper_days": 60,
+      "paper_return": -0.00823735999999975,
+      "paper_sharpe": -1.418689920471216,
+      "paper_trades": 10
+    },
+    {
+      "spec_id": "v2_ml_d1_logit",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "ml_not_better_than_simple"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_not_positive"
+      ],
+      "test_sharpe": -0.646369,
+      "paper_days": 60,
+      "paper_return": 0.0,
+      "paper_sharpe": null,
+      "paper_trades": 0
+    },
+    {
+      "spec_id": "v2_session_breakout",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3"
+      ],
+      "test_sharpe": -0.236601,
+      "paper_days": 60,
+      "paper_return": 0.002940639999999828,
+      "paper_sharpe": 0.21894271194835194,
+      "paper_trades": 26
+    },
+    {
+      "spec_id": "v2_trend_carry",
+      "status": "CHALLENGER",
+      "gate_b_fail": [],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.441711,
+      "paper_days": 60,
+      "paper_return": 0.021609510000000443,
+      "paper_sharpe": 4.265748071122966,
+      "paper_trades": 1
+    },
+    {
+      "spec_id": "v2_xpair_strength",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.173698,
+      "paper_days": 60,
+      "paper_return": 0.022477820000000426,
+      "paper_sharpe": 4.103703326294657,
+      "paper_trades": 1
+    },
+    {
+      "spec_id": "v3_carry_only",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "trades",
+        "sharpe",
+        "subperiod_not_positive",
+        "single_regime_dependence",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.391782,
+      "paper_days": 60,
+      "paper_return": 0.034796990000000694,
+      "paper_sharpe": 2.2896301475563328,
+      "paper_trades": 1
+    },
+    {
+      "spec_id": "v3_carry_trend_7p",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.524903,
+      "paper_days": 60,
+      "paper_return": 0.011928439999999707,
+      "paper_sharpe": 2.7546228077107897,
+      "paper_trades": 3
+    },
+    {
+      "spec_id": "v3_carry_trend_mh",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.366952,
+      "paper_days": 60,
+      "paper_return": 0.009583699999999418,
+      "paper_sharpe": 2.4649249335534,
+      "paper_trades": 3
+    },
+    {
+      "spec_id": "v3_carry_trend_xs",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.499494,
+      "paper_days": 60,
+      "paper_return": 0.015657660000000462,
+      "paper_sharpe": 3.539260123136561,
+      "paper_trades": 1
+    },
+    {
+      "spec_id": "v4_carry_trend_daily",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "single_regime_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.505282,
+      "paper_days": 59,
+      "paper_return": 0.012696839999999154,
+      "paper_sharpe": 2.910595591630636,
+      "paper_trades": 5
+    },
+    {
+      "spec_id": "v4_carry_trend_daily_fast",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.083373,
+      "paper_days": 59,
+      "paper_return": 0.0185564300000014,
+      "paper_sharpe": 3.791342752206143,
+      "paper_trades": 4
+    },
+    {
+      "spec_id": "v4_carry_trend_h4",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.045796,
+      "paper_days": 59,
+      "paper_return": 0.013425219123541554,
+      "paper_sharpe": 2.209767683179578,
+      "paper_trades": 33
+    },
+    {
+      "spec_id": "v5_carry_trend_daily_10p",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "sharpe",
+        "positive_years",
+        "subperiod_not_positive",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.191054,
+      "paper_days": 59,
+      "paper_return": 0.020806099037031345,
+      "paper_sharpe": 2.9149395747643765,
+      "paper_trades": 2
+    },
+    {
+      "spec_id": "v5_carry_trend_weekly_10p",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "sharpe",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.051877,
+      "paper_days": 59,
+      "paper_return": 0.012421750000000564,
+      "paper_sharpe": 2.008862730627184,
+      "paper_trades": 2
+    },
+    {
+      "spec_id": "v6_carry_trend_daily_mkt_7p",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "single_regime_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.522722,
+      "paper_days": 59,
+      "paper_return": 0.016651629999999917,
+      "paper_sharpe": 2.7595114340443563,
+      "paper_trades": 4
+    },
+    {
+      "spec_id": "v6_carry_trend_mkt_7p",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.434233,
+      "paper_days": 59,
+      "paper_return": 0.021614949999999578,
+      "paper_sharpe": 3.5526767040179195,
+      "paper_trades": 3
+    },
+    {
+      "spec_id": "v6_trend_carry_mkt_5p",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "sharpe",
+        "few_positive_pairs",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.395869,
+      "paper_days": 59,
+      "paper_return": 0.021614949999999578,
+      "paper_sharpe": 3.5526767040179195,
+      "paper_trades": 3
+    },
+    {
+      "spec_id": "v7_carry_monthly",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "trades",
+        "sharpe",
+        "positive_years",
+        "subperiod_not_positive",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.008347,
+      "paper_days": 59,
+      "paper_return": 0.04844332000000051,
+      "paper_sharpe": 3.282414617766851,
+      "paper_trades": 2
+    },
+    {
+      "spec_id": "v7_ccv_monthly",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.181258,
+      "paper_days": 59,
+      "paper_return": 0.02725913000000002,
+      "paper_sharpe": 1.983611964832378,
+      "paper_trades": 3
+    },
+    {
+      "spec_id": "v7_cm_monthly",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "sharpe",
+        "subperiod_not_positive",
+        "few_positive_pairs",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.223979,
+      "paper_days": 59,
+      "paper_return": 0.05632510000000068,
+      "paper_sharpe": 3.3871198220439482,
+      "paper_trades": 2
+    },
+    {
+      "spec_id": "v8_dollar_carry",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "trades",
+        "sharpe",
+        "positive_years",
+        "subperiod_not_positive",
+        "few_positive_pairs",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": 0.017552,
+      "paper_days": 59,
+      "paper_return": 0.06834247000000038,
+      "paper_sharpe": 4.714321636962958,
+      "paper_trades": 0
+    },
+    {
+      "spec_id": "v8_dollar_carry_trend",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_trades",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.136052,
+      "paper_days": 59,
+      "paper_return": 0.06834247000000038,
+      "paper_sharpe": 4.714321636962958,
+      "paper_trades": 0
+    },
+    {
+      "spec_id": "v9_tsmom_multi",
+      "status": "REJECTED",
+      "gate_b_fail": [
+        "profit_factor",
+        "sharpe",
+        "positive_years",
+        "single_year_dependence",
+        "max_drawdown",
+        "subperiod_not_positive",
+        "fragile_to_cost_2x",
+        "few_positive_pairs",
+        "single_regime_dependence",
+        "deflated_sharpe",
+        "top5_trade_dependence",
+        "top1_trade_dependence"
+      ],
+      "paper_gate_fail": [
+        "paper_months<3",
+        "paper_backtest_divergence"
+      ],
+      "test_sharpe": -0.162284,
+      "paper_days": 59,
+      "paper_return": 0.034852452061425065,
+      "paper_sharpe": 1.5922154768096846,
+      "paper_trades": 20
+    }
+  ],
+  "history": []
+}
