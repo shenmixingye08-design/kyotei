@@ -1,6 +1,6 @@
 {
- "at": "2026-12-21 06:15:28.078876+00:00",
- "ok": 29,
+ "at": "2026-12-21 15:51:12.199558+00:00",
+ "ok": 34,
  "series": {
   "IR3TIB01USM156N": {
    "cached": true,
@@ -23,24 +23,24 @@
    "last": "2026-01-01"
   },
   "IR3TIB01AUM156N": {
-   "source": "fred",
-   "rows": 707,
-   "first": "1968-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 707
   },
   "IR3TIB01NZM156N": {
-   "source": "fred",
-   "rows": 636,
-   "first": "1973-12-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 636
   },
   "IR3TIB01CAM156N": {
-   "skipped": "source unreachable this run",
-   "stale_cache": true
+   "source": "fred",
+   "rows": 851,
+   "first": "1956-01-01",
+   "last": "2026-11-01"
   },
   "IR3TIB01CHM156N": {
-   "skipped": "source unreachable this run",
-   "stale_cache": true
+   "source": "fred",
+   "rows": 329,
+   "first": "1999-07-01",
+   "last": "2026-11-01"
   },
   "DEXJPUS": {
    "cached": true,
@@ -63,22 +63,16 @@
    "rows": 14012
   },
   "DEXCAUS": {
-   "source": "fred",
-   "rows": 14034,
-   "first": "1971-01-04",
-   "last": "2026-12-11"
+   "cached": true,
+   "rows": 14034
   },
   "DEXSZUS": {
-   "source": "fred",
-   "rows": 14028,
-   "first": "1971-01-04",
-   "last": "2026-12-11"
+   "cached": true,
+   "rows": 14028
   },
   "VIXCLS": {
-   "source": "fred",
-   "rows": 9341,
-   "first": "1990-01-02",
-   "last": "2026-12-17"
+   "cached": true,
+   "rows": 9341
   },
   "CPI_USD": {
    "cached": true,
@@ -139,34 +133,24 @@
    "rows": 689
   },
   "IRLTLT01NZM156N": {
-   "source": "fred",
-   "rows": 682,
-   "first": "1970-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 682
   },
   "IRLTLT01CAM156N": {
-   "source": "fred",
-   "rows": 863,
-   "first": "1955-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 863
   },
   "IRLTLT01CHM156N": {
-   "source": "fred",
-   "rows": 863,
-   "first": "1955-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 863
   },
   "EQ_USD": {
-   "source": "SPASTT01USM661N",
-   "rows": 839,
-   "first": "1957-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 839
   },
   "EQ_EUR": {
-   "source": "SPASTT01DEM661N",
-   "rows": 803,
-   "first": "1960-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 803
   },
   "EQ_JPY": {
    "source": "SPASTT01JPM661N",
@@ -175,16 +159,22 @@
    "last": "2026-11-01"
   },
   "EQ_GBP": {
-   "skipped": "source unreachable this run",
-   "stale_cache": true
+   "source": "SPASTT01GBM661N",
+   "rows": 828,
+   "first": "1957-12-01",
+   "last": "2026-11-01"
   },
   "EQ_AUD": {
-   "skipped": "source unreachable this run",
-   "stale_cache": true
+   "source": "SPASTT01AUM661N",
+   "rows": 827,
+   "first": "1958-01-01",
+   "last": "2026-11-01"
   },
   "EQ_NZD": {
-   "skipped": "source unreachable this run",
-   "stale_cache": true
+   "source": "SPASTT01NZM661N",
+   "rows": 719,
+   "first": "1967-01-01",
+   "last": "2026-11-01"
   },
   "EQ_CAD": {
    "skipped": "source unreachable this run",
