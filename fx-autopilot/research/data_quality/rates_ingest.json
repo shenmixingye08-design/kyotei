@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22 00:53:38.162629+00:00",
+ "at": "2026-12-22 10:37:06.376404+00:00",
  "ok": 40,
  "series": {
   "IR3TIB01USM156N": {
@@ -173,16 +173,12 @@
    "rows": 719
   },
   "EQ_CAD": {
-   "source": "SPASTT01CAM661N",
-   "rows": 851,
-   "first": "1956-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 851
   },
   "EQ_CHF": {
-   "source": "SPASTT01CHM661N",
-   "rows": 863,
-   "first": "1955-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 863
   }
  }
 }
