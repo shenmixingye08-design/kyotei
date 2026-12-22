@@ -1,6 +1,6 @@
 {
- "at": "2026-12-21 15:51:12.199558+00:00",
- "ok": 34,
+ "at": "2026-12-22 00:53:38.162629+00:00",
+ "ok": 40,
  "series": {
   "IR3TIB01USM156N": {
    "cached": true,
@@ -31,16 +31,12 @@
    "rows": 636
   },
   "IR3TIB01CAM156N": {
-   "source": "fred",
-   "rows": 851,
-   "first": "1956-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 851
   },
   "IR3TIB01CHM156N": {
-   "source": "fred",
-   "rows": 329,
-   "first": "1999-07-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 329
   },
   "DEXJPUS": {
    "cached": true,
@@ -95,20 +91,28 @@
    "last": "2025-03-01"
   },
   "CPI_AUD": {
-   "skipped": "source unreachable this run",
-   "stale_cache": true
+   "source": "AUSCPIALLQINMEI(stale)",
+   "rows": 307,
+   "first": "1948-07-01",
+   "last": "2025-01-01"
   },
   "CPI_NZD": {
-   "skipped": "source unreachable this run",
-   "stale_cache": true
+   "source": "NZLCPIALLQINMEI(stale)",
+   "rows": 444,
+   "first": "1914-04-01",
+   "last": "2025-01-01"
   },
   "CPI_CAD": {
-   "skipped": "source unreachable this run",
-   "stale_cache": true
+   "source": "CANCPIALLMINMEI(stale)",
+   "rows": 1335,
+   "first": "1914-01-01",
+   "last": "2025-03-01"
   },
   "CPI_CHF": {
-   "skipped": "source unreachable this run",
-   "stale_cache": true
+   "source": "CHECPIALLMINMEI(stale)",
+   "rows": 844,
+   "first": "1955-01-01",
+   "last": "2025-04-01"
   },
   "IRLTLT01USM156N": {
    "cached": true,
@@ -153,36 +157,32 @@
    "rows": 803
   },
   "EQ_JPY": {
-   "source": "SPASTT01JPM661N",
-   "rows": 815,
-   "first": "1959-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 815
   },
   "EQ_GBP": {
-   "source": "SPASTT01GBM661N",
-   "rows": 828,
-   "first": "1957-12-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 828
   },
   "EQ_AUD": {
-   "source": "SPASTT01AUM661N",
-   "rows": 827,
-   "first": "1958-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 827
   },
   "EQ_NZD": {
-   "source": "SPASTT01NZM661N",
-   "rows": 719,
-   "first": "1967-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 719
   },
   "EQ_CAD": {
-   "skipped": "source unreachable this run",
-   "stale_cache": true
+   "source": "SPASTT01CAM661N",
+   "rows": 851,
+   "first": "1956-01-01",
+   "last": "2026-11-01"
   },
   "EQ_CHF": {
-   "skipped": "source unreachable this run",
-   "stale_cache": true
+   "source": "SPASTT01CHM661N",
+   "rows": 863,
+   "first": "1955-01-01",
+   "last": "2026-11-01"
   }
  }
 }

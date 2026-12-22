@@ -1,14 +1,14 @@
 {
   "spec_id": "v11_intraday_region",
   "spec_hash": "7b2cf2c1c2e0a5788bebd5f02e5b6a5695cc4a03f6f682ab1e400a072b8e2467",
-  "last_bar": "2026-12-21 14:00:00+00:00",
+  "last_bar": "2026-12-21 23:00:00+00:00",
   "started_at": "2026-09-26T10:06:37.774297+00:00",
   "start": "2026-09-26 08:51:14.579398+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1457,
+  "bars_processed": 1466,
   "risk_state": {
-    "equity": 990623.5430443223,
+    "equity": 990386.752324322,
     "hwm": 1027818.520948374,
     "day_key": "2026-12-21",
     "week_key": "2026-W52",
@@ -19,9 +19,145 @@
     "broker_connected": true
   },
   "broker_state": {
-    "cash": 990623.5430443223,
+    "cash": 990386.752324322,
     "positions": {},
-    "pending": [],
+    "pending": [
+      {
+        "client_order_id": "09cc852f1ae967bdbf0db04b",
+        "pair": "USDJPY",
+        "side": 1,
+        "units": 3000.0,
+        "kind": "MARKET",
+        "sl": 3.383600470015572,
+        "tp": null,
+        "trail": null,
+        "max_bars": 8.0,
+        "reason": "entry",
+        "decided_at": "2026-12-21 23:00:00+00:00",
+        "meta": {
+          "risk_jpy": 10150.801410046717,
+          "checks": {
+            "ok": true,
+            "value": {
+              "units": 3000,
+              "risk_jpy": 10150.8,
+              "notional_jpy": 485104.5,
+              "lev_after": 0.49,
+              "cap_leverage_units": 30624,
+              "cap_currency_units": 12250
+            }
+          }
+        }
+      },
+      {
+        "client_order_id": "f9b3fd1878319c14694cacdb",
+        "pair": "EURJPY",
+        "side": 1,
+        "units": 2000.0,
+        "kind": "MARKET",
+        "sl": 4.087497593612293,
+        "tp": null,
+        "trail": null,
+        "max_bars": 8.0,
+        "reason": "entry",
+        "decided_at": "2026-12-21 23:00:00+00:00",
+        "meta": {
+          "risk_jpy": 8174.995187224586,
+          "checks": {
+            "ok": true,
+            "value": {
+              "units": 2000,
+              "risk_jpy": 8175.0,
+              "notional_jpy": 346176.0,
+              "lev_after": 0.839,
+              "cap_leverage_units": 25807,
+              "cap_currency_units": 11444
+            }
+          }
+        }
+      },
+      {
+        "client_order_id": "508b793ee68b95b6ec3fa8df",
+        "pair": "AUDUSD",
+        "side": -1,
+        "units": 3000.0,
+        "kind": "MARKET",
+        "sl": 0.021697119348019885,
+        "tp": null,
+        "trail": null,
+        "max_bars": 8.0,
+        "reason": "entry",
+        "decided_at": "2026-12-21 23:00:00+00:00",
+        "meta": {
+          "risk_jpy": 10525.370232761514,
+          "checks": {
+            "ok": true,
+            "value": {
+              "units": 3000,
+              "risk_jpy": 10525.37,
+              "notional_jpy": 315000.18,
+              "lev_after": 1.157,
+              "cap_leverage_units": 39244,
+              "cap_currency_units": 14244
+            }
+          }
+        }
+      },
+      {
+        "client_order_id": "85ae5fc4df0f1c05802a2e36",
+        "pair": "GBPJPY",
+        "side": 1,
+        "units": 2000.0,
+        "kind": "MARKET",
+        "sl": 5.137877671286016,
+        "tp": null,
+        "trail": null,
+        "max_bars": 8.0,
+        "reason": "entry",
+        "decided_at": "2026-12-21 23:00:00+00:00",
+        "meta": {
+          "risk_jpy": 10275.75534257203,
+          "checks": {
+            "ok": true,
+            "value": {
+              "units": 2000,
+              "risk_jpy": 10275.76,
+              "notional_jpy": 413231.42,
+              "lev_after": 1.575,
+              "cap_leverage_units": 18419,
+              "cap_currency_units": 9587
+            }
+          }
+        }
+      },
+      {
+        "client_order_id": "5dce41124224da5988c114bc",
+        "pair": "NZDUSD",
+        "side": -1,
+        "units": 4000.0,
+        "kind": "MARKET",
+        "sl": 0.017529413310340747,
+        "tp": null,
+        "trail": null,
+        "max_bars": 8.0,
+        "reason": "entry",
+        "decided_at": "2026-12-21 23:00:00+00:00",
+        "meta": {
+          "risk_jpy": 11338.129705608259,
+          "checks": {
+            "ok": true,
+            "value": {
+              "units": 4000,
+              "risk_jpy": 11338.13,
+              "notional_jpy": 347454.48,
+              "lev_after": 1.925,
+              "cap_leverage_units": 39055,
+              "cap_currency_units": 13592
+            }
+          }
+        }
+      }
+    ],
     "client_ids": [
       "0015f39725f9d66f4aa6ba57",
       "001fede2601c20ad464093e8",
@@ -99,6 +235,7 @@
       "09887877032fab9c58fcb332",
       "09900261caff3a8d6f8b5e0d",
       "09965b6ca5f2f1f474f68cf4",
+      "09cc852f1ae967bdbf0db04b",
       "09f44db6f60cc23993aed254",
       "0a2a9990ea95b5ef36196654",
       "0a3b388838869164a50e52dd",
@@ -143,6 +280,7 @@
       "0ec205fd23795b7fd47d3a57",
       "0ed62d58c046abece805fd00",
       "0ed7c292a6f1859c215aa621",
+      "0ede67e4e1448525497ee96c",
       "0ef3a48f839bf949ce3a5558",
       "0f24fad38afa5d8e593119c8",
       "0f2d426192da175cb8299105",
@@ -183,6 +321,7 @@
       "12802a979480ec37b289d4f2",
       "12a40430ab1d5e24ca45c467",
       "12a8c2d08bfd998d0252a5c7",
+      "12c461b6cc99c1cf71c9d714",
       "12f7ef5705d36036f18a76a8",
       "13087fb84de5dd96398820e9",
       "130c48ea5888b075b764e956",
@@ -263,6 +402,7 @@
       "1cc6649b23c2f229e0487438",
       "1cd986b1b6f9f94c871ab307",
       "1ce1cdd9d97dea4471542a7e",
+      "1cecef39c83151cee3ffce91",
       "1cfd075d8c28a104fee34bf9",
       "1d1ef6ae956fe5e64b69dc8c",
       "1d29ed5ac28564a12482c0ee",
@@ -636,6 +776,7 @@
       "502850130728f2b0c2ef3f89",
       "503f75cf2ad2f89279e18f8f",
       "5058e6b557093d6045aea40a",
+      "508b793ee68b95b6ec3fa8df",
       "50a7228d3890cc22d709be34",
       "50ba67a1d066544028e8b1c1",
       "50dda36f71710c8301d0d2d8",
@@ -646,6 +787,7 @@
       "510ea654efc979b805210ef5",
       "5165c7f2032ffa45eb6b0a7d",
       "519e8ce7d2e8266a502c856d",
+      "519f936658cfe533854007e7",
       "51abfe3f01a593af770540a9",
       "51e873e429684d381a6de09b",
       "5253f3744a1b872cd6051ee5",
@@ -694,6 +836,7 @@
       "590a31e7e3b800c79ad7872b",
       "59120468767aaf8c6c228e5b",
       "593545297a0bd67c1383aa4e",
+      "593c925d01e11a6f6970117a",
       "597acffb2a5586190a8624d9",
       "59ab460cae5f2dff8fbcf84e",
       "59eae33af5862c496aa48692",
@@ -726,6 +869,7 @@
       "5dad61370de1ead7ef40c59f",
       "5db6f8c3d614e68a0b9307b4",
       "5dcb41af596c318589ad83aa",
+      "5dce41124224da5988c114bc",
       "5de4efb3cf54e49fe789271b",
       "5e389f6ddb443c12373a7d76",
       "5e4ab0a41db6dd06c57dc6c7",
@@ -996,6 +1140,7 @@
       "85558f96e81043751a9afdc2",
       "855cc755c21fb2d00f2def98",
       "857cafc761afb341664ccaf0",
+      "85ae5fc4df0f1c05802a2e36",
       "85c1c0242b798adeabcd93f9",
       "85cb09e0703f3d603069759c",
       "85cb66e89968157fbcce6f01",
@@ -1175,6 +1320,7 @@
       "a1bf9ca7c33ceae29944e783",
       "a1e0f7ac44ae206ebd57d73b",
       "a202d7cc2b08739e970b2912",
+      "a241e4cfc170ab5cf1231920",
       "a251d13448623757fe395841",
       "a2794a83732eac8a31b6f7e3",
       "a28001d9e07e77e4b8178479",
@@ -1349,6 +1495,7 @@
       "b9417eba46a8657842b71db1",
       "b98460d8b26490a2abed3de0",
       "b9b88cda5d1ecf2ef9e0671f",
+      "b9b9aa7b1d7ac6f90972cbd0",
       "b9c51b0b19052ae8590806d1",
       "b9c880847581b0ce8c3c454a",
       "ba0c7bf1a07ea36721fc8f90",
@@ -1358,12 +1505,14 @@
       "ba21f10c611ec3f72c6d350b",
       "ba80a118b2059099ecfe9101",
       "ba985bdc39c043e3ca1bdc32",
+      "bac9104d69339f60cc7450be",
       "baf40bba29cd4495c69bdc54",
       "bb0d1a66106fffe8b683e7dc",
       "bb2d8228ceb17518dfedabb5",
       "bb3f27500743dc66ba33f781",
       "bb5d250a12d59e693c19c7a3",
       "bc32fea3e2f05892018880fb",
+      "bc56e5737853eb145f5f49aa",
       "bc66f90d2fb4e9f22a1db170",
       "bc6e8f2d626b8b5ec36ffb96",
       "bcaa2d60843fb7128b128f57",
@@ -1383,6 +1532,7 @@
       "bf24256a63955c92b96eb0b7",
       "bf4299b553ad16c78a8c2355",
       "bfa8aa4e2df3a79ed249d143",
+      "bfbc6f37f1079b36b6b9c8cf",
       "bfc5e68f102f0d72f73a8842",
       "bfccc512a8e4884480165c9d",
       "bff71b1232eff3cb7a3197b5",
@@ -1779,6 +1929,7 @@
       "f9236dca82aff30f079d074d",
       "f9240086aa69d9985a594442",
       "f95b2ef410d2f33f1be3b8e2",
+      "f9b3fd1878319c14694cacdb",
       "f9c99a0e35871dbc05de05c5",
       "f9d1cbc4dd0f6401ef37d164",
       "f9f4aa2fae91513ae065dff7",
@@ -1827,34 +1978,34 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-12-21 14:00:00+00:00"
+      "last_bar": "2026-12-21 23:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-21 14:00:00+00:00"
+      "last_bar": "2026-12-21 23:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-21 14:00:00+00:00"
+      "last_bar": "2026-12-21 23:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-21 14:00:00+00:00"
+      "last_bar": "2026-12-21 23:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-12-21 14:00:00+00:00"
+      "last_bar": "2026-12-21 23:00:00+00:00"
     },
     "AUDJPY": {
-      "last_bar": "2026-12-21 14:00:00+00:00"
+      "last_bar": "2026-12-21 23:00:00+00:00"
     },
     "GBPJPY": {
-      "last_bar": "2026-12-21 14:00:00+00:00"
+      "last_bar": "2026-12-21 23:00:00+00:00"
     },
     "NZDUSD": {
-      "last_bar": "2026-12-21 14:00:00+00:00"
+      "last_bar": "2026-12-21 23:00:00+00:00"
     },
     "USDCAD": {
-      "last_bar": "2026-12-21 14:00:00+00:00"
+      "last_bar": "2026-12-21 23:00:00+00:00"
     },
     "USDCHF": {
-      "last_bar": "2026-12-21 14:00:00+00:00"
+      "last_bar": "2026-12-21 23:00:00+00:00"
     }
   }
 }
