@@ -1,10 +1,12 @@
 {
- "at": "2026-12-23 19:11:26.779841+00:00",
+ "at": "2026-12-24 01:48:13.573981+00:00",
  "ok": 40,
  "series": {
   "IR3TIB01USM156N": {
-   "cached": true,
-   "rows": 749
+   "source": "fred",
+   "rows": 749,
+   "first": "1964-06-01",
+   "last": "2026-11-01"
   },
   "IR3TIB01EZM156N": {
    "source": "fred",
@@ -13,8 +15,10 @@
    "last": "2026-01-01"
   },
   "IR3TIB01JPM156N": {
-   "cached": true,
-   "rows": 296
+   "source": "fred",
+   "rows": 296,
+   "first": "2002-04-01",
+   "last": "2026-11-01"
   },
   "IR3TIB01GBM156N": {
    "source": "fred",
@@ -39,24 +43,34 @@
    "rows": 329
   },
   "DEXJPUS": {
-   "cached": true,
-   "rows": 14022
+   "source": "fred",
+   "rows": 14027,
+   "first": "1971-01-04",
+   "last": "2026-12-18"
   },
   "DEXUSEU": {
-   "cached": true,
-   "rows": 7007
+   "source": "fred",
+   "rows": 7012,
+   "first": "1999-01-04",
+   "last": "2026-12-18"
   },
   "DEXUSUK": {
-   "cached": true,
-   "rows": 14028
+   "source": "fred",
+   "rows": 14033,
+   "first": "1971-01-04",
+   "last": "2026-12-18"
   },
   "DEXUSAL": {
-   "cached": true,
-   "rows": 14021
+   "source": "fred",
+   "rows": 14026,
+   "first": "1971-01-04",
+   "last": "2026-12-18"
   },
   "DEXUSNZ": {
-   "cached": true,
-   "rows": 14012
+   "source": "fred",
+   "rows": 14017,
+   "first": "1971-01-04",
+   "last": "2026-12-18"
   },
   "DEXCAUS": {
    "cached": true,
@@ -71,12 +85,16 @@
    "rows": 9341
   },
   "CPI_USD": {
-   "cached": true,
-   "rows": 958
+   "source": "CPIAUCSL",
+   "rows": 958,
+   "first": "1947-01-01",
+   "last": "2026-11-01"
   },
   "CPI_EUR": {
-   "cached": true,
-   "rows": 360
+   "source": "CP0000EZ19M086NEST",
+   "rows": 360,
+   "first": "1996-12-01",
+   "last": "2026-11-01"
   },
   "CPI_JPY": {
    "source": "JPNCPIALLMINMEI(stale)",
@@ -115,8 +133,10 @@
    "last": "2025-04-01"
   },
   "IRLTLT01USM156N": {
-   "cached": true,
-   "rows": 884
+   "source": "fred",
+   "rows": 884,
+   "first": "1953-04-01",
+   "last": "2026-11-01"
   },
   "IRLTLT01EZM156N": {
    "source": "fred",
@@ -125,16 +145,22 @@
    "last": "2026-01-01"
   },
   "IRLTLT01JPM156N": {
-   "cached": true,
-   "rows": 455
+   "source": "fred",
+   "rows": 455,
+   "first": "1989-01-01",
+   "last": "2026-11-01"
   },
   "IRLTLT01GBM156N": {
-   "cached": true,
-   "rows": 803
+   "source": "fred",
+   "rows": 803,
+   "first": "1960-01-01",
+   "last": "2026-11-01"
   },
   "IRLTLT01AUM156N": {
-   "cached": true,
-   "rows": 689
+   "source": "fred",
+   "rows": 689,
+   "first": "1969-07-01",
+   "last": "2026-11-01"
   },
   "IRLTLT01NZM156N": {
    "cached": true,

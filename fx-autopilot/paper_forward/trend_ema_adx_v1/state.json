@@ -1,25 +1,25 @@
 {
   "spec_id": "trend_ema_adx_v1",
   "spec_hash": "8fcf2bce96b78a30ed6b090780b7b408ec3fbfba864e546df4248966bf2d1a9e",
-  "last_bar": "2026-12-23 18:00:00+00:00",
+  "last_bar": "2026-12-24 00:00:00+00:00",
   "started_at": "2026-09-25T12:21:55.805194+00:00",
   "start": "2026-09-25 12:17:20.618233+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1517,
+  "bars_processed": 1523,
   "risk_state": {
-    "equity": 955911.0536950164,
+    "equity": 956765.6018063177,
     "hwm": 1000000.0,
-    "day_key": "2026-12-23",
+    "day_key": "2026-12-24",
     "week_key": "2026-W52",
-    "day_start_equity": 956131.0536950165,
+    "day_start_equity": 956765.6018063177,
     "week_start_equity": 968908.0352737842,
     "kill_switch": false,
     "kill_reason": "",
     "broker_connected": true
   },
   "broker_state": {
-    "cash": 954619.0536950165,
+    "cash": 955099.6018063179,
     "positions": {
       "USDJPY": {
         "client_order_id": "67fa6df72edfa894114425c8",
@@ -31,12 +31,12 @@
         "tp": null,
         "trail": 0.382011084051753,
         "max_bars": null,
-        "bars": 11,
+        "bars": 17,
         "best_close": 161.91899999999998,
         "cost_spread": 34.000000000162345,
         "cost_slip": 34.0,
         "commission": 0.0,
-        "swap": 0.0,
+        "swap": 480.5481113013699,
         "equity_at_entry": 954661.0536950168,
         "risk_jpy": 4058.8677680498754,
         "notional_jpy": 2749223.0,
@@ -131,19 +131,19 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-12-23 18:00:00+00:00"
+      "last_bar": "2026-12-24 00:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-23 18:00:00+00:00"
+      "last_bar": "2026-12-24 00:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-23 18:00:00+00:00"
+      "last_bar": "2026-12-24 00:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-23 18:00:00+00:00"
+      "last_bar": "2026-12-24 00:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-12-23 18:00:00+00:00"
+      "last_bar": "2026-12-24 00:00:00+00:00"
     }
   }
 }
