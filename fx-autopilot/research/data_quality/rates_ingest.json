@@ -1,12 +1,10 @@
 {
- "at": "2026-12-24 01:48:13.573981+00:00",
+ "at": "2026-12-24 10:36:07.512464+00:00",
  "ok": 40,
  "series": {
   "IR3TIB01USM156N": {
-   "source": "fred",
-   "rows": 749,
-   "first": "1964-06-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 749
   },
   "IR3TIB01EZM156N": {
    "source": "fred",
@@ -15,10 +13,8 @@
    "last": "2026-01-01"
   },
   "IR3TIB01JPM156N": {
-   "source": "fred",
-   "rows": 296,
-   "first": "2002-04-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 296
   },
   "IR3TIB01GBM156N": {
    "source": "fred",
@@ -27,12 +23,16 @@
    "last": "2026-01-01"
   },
   "IR3TIB01AUM156N": {
-   "cached": true,
-   "rows": 707
+   "source": "fred",
+   "rows": 707,
+   "first": "1968-01-01",
+   "last": "2026-11-01"
   },
   "IR3TIB01NZM156N": {
-   "cached": true,
-   "rows": 636
+   "source": "fred",
+   "rows": 636,
+   "first": "1973-12-01",
+   "last": "2026-11-01"
   },
   "IR3TIB01CAM156N": {
    "cached": true,
@@ -43,58 +43,50 @@
    "rows": 329
   },
   "DEXJPUS": {
+   "cached": true,
+   "rows": 14027
+  },
+  "DEXUSEU": {
+   "cached": true,
+   "rows": 7012
+  },
+  "DEXUSUK": {
+   "cached": true,
+   "rows": 14033
+  },
+  "DEXUSAL": {
+   "cached": true,
+   "rows": 14026
+  },
+  "DEXUSNZ": {
+   "cached": true,
+   "rows": 14017
+  },
+  "DEXCAUS": {
    "source": "fred",
-   "rows": 14027,
+   "rows": 14039,
    "first": "1971-01-04",
    "last": "2026-12-18"
   },
-  "DEXUSEU": {
-   "source": "fred",
-   "rows": 7012,
-   "first": "1999-01-04",
-   "last": "2026-12-18"
-  },
-  "DEXUSUK": {
+  "DEXSZUS": {
    "source": "fred",
    "rows": 14033,
    "first": "1971-01-04",
    "last": "2026-12-18"
   },
-  "DEXUSAL": {
-   "source": "fred",
-   "rows": 14026,
-   "first": "1971-01-04",
-   "last": "2026-12-18"
-  },
-  "DEXUSNZ": {
-   "source": "fred",
-   "rows": 14017,
-   "first": "1971-01-04",
-   "last": "2026-12-18"
-  },
-  "DEXCAUS": {
-   "cached": true,
-   "rows": 14034
-  },
-  "DEXSZUS": {
-   "cached": true,
-   "rows": 14028
-  },
   "VIXCLS": {
-   "cached": true,
-   "rows": 9341
+   "source": "fred",
+   "rows": 9344,
+   "first": "1990-01-02",
+   "last": "2026-12-22"
   },
   "CPI_USD": {
-   "source": "CPIAUCSL",
-   "rows": 958,
-   "first": "1947-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 958
   },
   "CPI_EUR": {
-   "source": "CP0000EZ19M086NEST",
-   "rows": 360,
-   "first": "1996-12-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 360
   },
   "CPI_JPY": {
    "source": "JPNCPIALLMINMEI(stale)",
@@ -133,10 +125,8 @@
    "last": "2025-04-01"
   },
   "IRLTLT01USM156N": {
-   "source": "fred",
-   "rows": 884,
-   "first": "1953-04-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 884
   },
   "IRLTLT01EZM156N": {
    "source": "fred",
@@ -145,42 +135,46 @@
    "last": "2026-01-01"
   },
   "IRLTLT01JPM156N": {
-   "source": "fred",
-   "rows": 455,
-   "first": "1989-01-01",
-   "last": "2026-11-01"
+   "cached": true,
+   "rows": 455
   },
   "IRLTLT01GBM156N": {
+   "cached": true,
+   "rows": 803
+  },
+  "IRLTLT01AUM156N": {
+   "cached": true,
+   "rows": 689
+  },
+  "IRLTLT01NZM156N": {
    "source": "fred",
+   "rows": 682,
+   "first": "1970-01-01",
+   "last": "2026-11-01"
+  },
+  "IRLTLT01CAM156N": {
+   "source": "fred",
+   "rows": 863,
+   "first": "1955-01-01",
+   "last": "2026-11-01"
+  },
+  "IRLTLT01CHM156N": {
+   "source": "fred",
+   "rows": 863,
+   "first": "1955-01-01",
+   "last": "2026-11-01"
+  },
+  "EQ_USD": {
+   "source": "SPASTT01USM661N",
+   "rows": 839,
+   "first": "1957-01-01",
+   "last": "2026-11-01"
+  },
+  "EQ_EUR": {
+   "source": "SPASTT01DEM661N",
    "rows": 803,
    "first": "1960-01-01",
    "last": "2026-11-01"
-  },
-  "IRLTLT01AUM156N": {
-   "source": "fred",
-   "rows": 689,
-   "first": "1969-07-01",
-   "last": "2026-11-01"
-  },
-  "IRLTLT01NZM156N": {
-   "cached": true,
-   "rows": 682
-  },
-  "IRLTLT01CAM156N": {
-   "cached": true,
-   "rows": 863
-  },
-  "IRLTLT01CHM156N": {
-   "cached": true,
-   "rows": 863
-  },
-  "EQ_USD": {
-   "cached": true,
-   "rows": 839
-  },
-  "EQ_EUR": {
-   "cached": true,
-   "rows": 803
   },
   "EQ_JPY": {
    "cached": true,
