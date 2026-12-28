@@ -1,12 +1,12 @@
 {
   "spec_id": "regime_switch_v1",
   "spec_hash": "acd1486f9282074212882f00f1a7fe7a0a9b84f761970c30da8cf03868f2dac2",
-  "last_bar": "2026-12-28 00:00:00+00:00",
+  "last_bar": "2026-12-28 05:00:00+00:00",
   "started_at": "2026-09-25T12:21:54.593686+00:00",
   "start": "2026-09-25 12:17:20.628812+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1557,
+  "bars_processed": 1562,
   "risk_state": {
     "equity": 994680.5032937005,
     "hwm": 1019640.3436389855,
@@ -21,8 +21,37 @@
   "broker_state": {
     "cash": 994680.5032937005,
     "positions": {},
-    "pending": [],
+    "pending": [
+      {
+        "client_order_id": "05002a90eb3739cbfe2bafc0",
+        "pair": "USDJPY",
+        "side": -1,
+        "units": 17000.0,
+        "kind": "MARKET",
+        "sl": 0.28476204587762277,
+        "tp": null,
+        "trail": null,
+        "max_bars": 24.0,
+        "reason": "entry",
+        "decided_at": "2026-12-28 05:00:00+00:00",
+        "meta": {
+          "risk_jpy": 4840.954779919587,
+          "checks": {
+            "ok": true,
+            "value": {
+              "units": 17000,
+              "risk_jpy": 4840.95,
+              "notional_jpy": 2762126.0,
+              "lev_after": 2.777,
+              "cap_leverage_units": 30610,
+              "cap_currency_units": 18366
+            }
+          }
+        }
+      }
+    ],
     "client_ids": [
+      "05002a90eb3739cbfe2bafc0",
       "089594833813fa5dfe8a6f68",
       "096562cf7941341192a68266",
       "0dad3bf82127cd78436d657a",
@@ -142,19 +171,19 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-12-28 00:00:00+00:00"
+      "last_bar": "2026-12-28 05:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-28 00:00:00+00:00"
+      "last_bar": "2026-12-28 05:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-28 00:00:00+00:00"
+      "last_bar": "2026-12-28 05:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-28 00:00:00+00:00"
+      "last_bar": "2026-12-28 05:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-12-28 00:00:00+00:00"
+      "last_bar": "2026-12-28 05:00:00+00:00"
     }
   }
 }
