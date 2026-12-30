@@ -1,18 +1,18 @@
 {
   "spec_id": "trend_tsmom_v1",
   "spec_hash": "12e018ee5dcdf9aa51cc80cfba7f73a00db6784b0db219a74d64837f692a2899",
-  "last_bar": "2026-12-29 21:00:00+00:00",
+  "last_bar": "2026-12-30 05:00:00+00:00",
   "started_at": "2026-09-25T12:21:56.325930+00:00",
   "start": "2026-09-25 12:17:20.622616+00:00",
   "halted": false,
   "consecutive_order_errors": 0,
-  "bars_processed": 1602,
+  "bars_processed": 1610,
   "risk_state": {
-    "equity": 1084635.0096178697,
-    "hwm": 1084812.6489986917,
-    "day_key": "2026-12-29",
+    "equity": 1083682.2631578697,
+    "hwm": 1085031.8819778694,
+    "day_key": "2026-12-30",
     "week_key": "2026-W53",
-    "day_start_equity": 1081125.5746986917,
+    "day_start_equity": 1084080.9814378698,
     "week_start_equity": 1078194.6948599932,
     "kill_switch": false,
     "kill_reason": "",
@@ -31,7 +31,7 @@
         "tp": null,
         "trail": null,
         "max_bars": 240.0,
-        "bars": 142,
+        "bars": 150,
         "best_close": 162.8895,
         "cost_spread": 7.499999999964757,
         "cost_slip": 10.0,
@@ -55,8 +55,8 @@
         "tp": null,
         "trail": null,
         "max_bars": 240.0,
-        "bars": 37,
-        "best_close": 1.062445,
+        "bars": 45,
+        "best_close": 1.0621650000000002,
         "cost_spread": 16.286099999962044,
         "cost_slip": 13.02888,
         "commission": 0.0,
@@ -103,19 +103,19 @@
   },
   "mgmt": {
     "USDJPY": {
-      "last_bar": "2026-12-29 20:00:00+00:00"
+      "last_bar": "2026-12-30 05:00:00+00:00"
     },
     "EURUSD": {
-      "last_bar": "2026-12-29 21:00:00+00:00"
+      "last_bar": "2026-12-30 05:00:00+00:00"
     },
     "EURJPY": {
-      "last_bar": "2026-12-29 20:00:00+00:00"
+      "last_bar": "2026-12-30 05:00:00+00:00"
     },
     "GBPUSD": {
-      "last_bar": "2026-12-29 20:00:00+00:00"
+      "last_bar": "2026-12-30 05:00:00+00:00"
     },
     "AUDUSD": {
-      "last_bar": "2026-12-29 20:00:00+00:00"
+      "last_bar": "2026-12-30 05:00:00+00:00"
     }
   }
 }
